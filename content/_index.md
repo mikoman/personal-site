@@ -1,14 +1,11 @@
-
 ---
 title: "Home"
 type: "page"
 ---
 
-# mikomanko
+<div class="tagline">.NET Developer • System Thinker • Minimalist Coder</div>
+<div class="location">📍 Edinburgh, Scotland, United Kingdom</div>
 
-.NET Developer • System Thinker • Minimalist Coder  
-📍 Edinburgh, Scotland, United Kingdom
+<blockquote>"Simplicity is not the absence of complexity, but the clarity to navigate it."</blockquote>
 
-> “Simplicity is not the absence of complexity, but the clarity to navigate it.”
-
-Welcome to my personal site. I build software systems, explore philosophy, and think in code.
+<p>Welcome to my personal site. I build software systems, explore philosophy, and think in code.</p>

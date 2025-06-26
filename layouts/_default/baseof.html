@@ -1,28 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>{{ .Title }} | mikomanko</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="/css/style.css">
+  <meta name="description" content="{{ .Params.description | default .Site.Params.description }}">
+  <meta name="author" content="{{ .Site.Params.author }}">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
 </head>
 <body class="dark">
-  <header>
-    <h1><a href="{{ "/" | relURL }}">mikomanko</a></h1>
-    <nav>
-      <a href="{{ "/about/" | relURL }}">About</a> |
-      <a href="{{ "/projects/" | relURL }}">Projects</a> |
-      <a href="{{ "/skills/" | relURL }}">Skills</a> |
-      <a href="{{ "/blog/" | relURL }}">Blog</a> |
-      <a href="{{ "/contact/" | relURL }}">Contact</a>
-    </nav>
-  </header>
-  <main>
-    {{ block "main" . }}{{ end }}
-  </main>
-  <footer>
-    <p>&copy; 2025 mikomanko</p>
-  </footer>
+  <div class="container">
+    <header>
+      <h1><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h1>
+      <nav>
+        <a href="{{ "/about/" | relURL }}">About</a>
+        <a href="{{ "/projects/" | relURL }}">Projects</a>
+        <a href="{{ "/skills/" | relURL }}">Skills</a>
+        <a href="{{ "/blog/" | relURL }}">Blog</a>
+        <a href="{{ "/contact/" | relURL }}">Contact</a>
+      </nav>
+    </header>
+    <main>
+      {{ block "main" . }}{{ end }}
+    </main>
+    <footer>
+      <p>&copy; {{ now.Year }} {{ .Site.Title }}</p>
+    </footer>
+  </div>
 </body>
 </html>

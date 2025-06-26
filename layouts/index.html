@@ -1,7 +1,23 @@
-
 {{ define "main" }}
-<h2>Welcome</h2>
-<p>.NET Developer • System Thinker • Minimalist Coder</p>
-<p>📍 Edinburgh, Scotland, United Kingdom</p>
-<blockquote>“Simplicity is not the absence of complexity, but the clarity to navigate it.”</blockquote>
+<div class="home-intro">
+  <h1>{{ .Content | markdownify }}</h1>
+</div>
+
+<div class="recent-content">
+  <h2>Recent Posts</h2>
+  {{ $posts := where .Site.RegularPages "Section" "blog" }}
+  {{ $posts = $posts | first 3 }}
+  {{ if $posts }}
+    {{ range $posts }}
+      <div class="blog-post">
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <div class="date">{{ .Date.Format "January 2, 2006" }}</div>
+        <p>{{ .Summary }}</p>
+      </div>
+    {{ end }}
+    <p><a href="/blog/">View all posts →</a></p>
+  {{ else }}
+    <p>No blog posts yet. Check back soon!</p>
+  {{ end }}
+</div>
 {{ end }}

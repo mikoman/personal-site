@@ -1,11 +1,76 @@
-
 baseURL = "https://mikomanko.io/"
 languageCode = "en-us"
 title = "mikomanko"
 theme = "custom"
+
+# Pagination
 [pagination]
   pagerSize = 5
+
+# Enable features
 enableRobotsTXT = true
+enableGitInfo = false
+
+# Build settings
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+# Content settings
+summaryLength = 200
+
+# Markup settings
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# Logging
+ignoreLogs = ['warning-goldmark-raw-html']
+
+# Site parameters
 [params]
-    description = "Personal site of a .NET developer and minimalist coder"
-    author = "mikomanko"
+  description = "Personal site of a .NET developer and minimalist coder"
+  author = "mikomanko"
+  github = "https://github.com/your-username"
+  linkedin = "https://linkedin.com/in/your-profile"
+  email = "you@example.com"
+
+# Menu
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 1
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 2
+  [[menu.main]]
+    identifier = "skills"
+    name = "Skills"
+    url = "/skills/"
+    weight = 3
+  [[menu.main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "/blog/"
+    weight = 4
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 5
+
+# RSS
+[outputFormats]
+  [outputFormats.RSS]
+    mediaType = "application/rss+xml"
+    baseName = "index"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  section = ["HTML", "RSS"]

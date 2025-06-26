@@ -3,9 +3,35 @@
   <channel>
     <title>Home on mikomanko</title>
     <link>http://localhost:1313/</link>
-    <description>Recent content in Home on mikomanko</description>
-    <generator>Hugo</generator>
+    <description>Personal site of a .NET developer and minimalist coder</description>
+    <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
+    <lastBuildDate>Wed, 15 Jan 2025 00:00:00 +0000</lastBuildDate>
+    
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>The Art of Simplicity in Software Development</title>
+      <link>http://localhost:1313/blog/first-post/</link>
+      <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/blog/first-post/</guid>
+      <description>&lt;p&gt;In software development, we often find ourselves caught between the need for functionality and the desire for elegance. The most successful systems I&amp;rsquo;ve encountered are those that embrace simplicity not as a limitation, but as a guiding principle.&lt;/p&gt;
+&lt;h2 id=&#34;what-simplicity-means-in-code&#34;&gt;What Simplicity Means in Code&lt;/h2&gt;
+&lt;p&gt;Simplicity in software isn&amp;rsquo;t about writing fewer lines of code—it&amp;rsquo;s about writing code that&amp;rsquo;s easy to understand, maintain, and extend. When I work on .NET applications, I constantly ask myself: &amp;ldquo;Can someone else read this code and immediately understand what it does?&amp;rdquo;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Systems Thinking: Beyond the Code</title>
+      <link>http://localhost:1313/blog/systems-thinking/</link>
+      <pubDate>Fri, 10 Jan 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/blog/systems-thinking/</guid>
+      <description>&lt;p&gt;Software development is often taught as a series of isolated skills: learn a language, master a framework, understand design patterns. But the most valuable skill I&amp;rsquo;ve developed isn&amp;rsquo;t technical—it&amp;rsquo;s the ability to think in systems.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-systems-thinking&#34;&gt;What is Systems Thinking?&lt;/h2&gt;
+&lt;p&gt;Systems thinking is the practice of understanding how things influence one another within a whole. In software development, this means seeing beyond individual functions or classes to understand how they interact, how data flows, and how changes in one area affect the entire system.&lt;/p&gt;</description>
+    </item>
+    
   </channel>
-</rss>
+</rss> 
