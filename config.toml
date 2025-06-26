@@ -120,7 +120,8 @@ tag = "tags"
 author = "authors"
 
 [languages.en]
-languageName = ":uk:"
+languageName = "English"
+weight = 1
 
 [[languages.en.menu.main]]
 name = "About"
@@ -144,5 +145,92 @@ url = "blog/"
 
 [[languages.en.menu.main]]
 name = "Contact"
+weight = 5
+url = "contact/"
+
+[languages.el]
+languageName = "Ελληνικά"
+weight = 2
+
+[[languages.el.menu.main]]
+name = "Σχετικά"
+weight = 1
+url = "about/"
+
+[[languages.el.menu.main]]
+name = "Έργα"
+weight = 2
+url = "projects/"
+
+[[languages.el.menu.main]]
+name = "Δεξιότητες"
+weight = 3
+url = "skills/"
+
+[[languages.el.menu.main]]
+name = "Ιστολόγιο"
+weight = 4
+url = "blog/"
+
+[[languages.el.menu.main]]
+name = "Επικοινωνία"
+weight = 5
+url = "contact/"
+
+[languages.ro]
+languageName = "Română"
+weight = 3
+
+[[languages.ro.menu.main]]
+name = "Despre"
+weight = 1
+url = "about/"
+
+[[languages.ro.menu.main]]
+name = "Proiecte"
+weight = 2
+url = "projects/"
+
+[[languages.ro.menu.main]]
+name = "Competențe"
+weight = 3
+url = "skills/"
+
+[[languages.ro.menu.main]]
+name = "Blog"
+weight = 4
+url = "blog/"
+
+[[languages.ro.menu.main]]
+name = "Contact"
+weight = 5
+url = "contact/"
+
+[languages.pl]
+languageName = "Polski"
+weight = 4
+
+[[languages.pl.menu.main]]
+name = "O mnie"
+weight = 1
+url = "about/"
+
+[[languages.pl.menu.main]]
+name = "Projekty"
+weight = 2
+url = "projects/"
+
+[[languages.pl.menu.main]]
+name = "Umiejętności"
+weight = 3
+url = "skills/"
+
+[[languages.pl.menu.main]]
+name = "Blog"
+weight = 4
+url = "blog/"
+
+[[languages.pl.menu.main]]
+name = "Kontakt"
 weight = 5
 url = "contact/"

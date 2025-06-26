@@ -1,0 +1,3 @@
+openai>=1.23.0        # or whatever the latest 1.x is
+tenacity>=8.3.0
+python-frontmatter>=1.1.0   # optional but recommended for YAML preservation

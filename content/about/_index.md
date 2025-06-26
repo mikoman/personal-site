@@ -6,7 +6,7 @@ I’m a .NET developer based in Edinburgh. I thrive at the intersection of creat
 
 
 
-> "Chaos is rejecting all you have learned, Chaos is being yourself."
+> “Chaos is rejecting all you have learned, Chaos is being yourself.”
 >
 > — Emil Cioran
 
