@@ -5,25 +5,31 @@ title: "Projects"
 Here are some of the projects I've worked on, ranging from user-facing applications to backend systems and developer tools.
 
 <div class="project-card">
-  <h3>Fanbase Platform</h3>
+  <h3>Fanbase</h3>
   <ul>
-    <li>Lead developer for a multi-client .NET MAUI application</li>
-    <li>Integrated secure token-based access with JWT and SecureStorage</li>
-    <li>Designed caching layers using Redis for optimized API performance</li>
-    <li>Built comprehensive configuration management system</li>
+    <li>Ported a legacy Xamarin application to a modern .NET MAUI architecture, improving maintainability and cross-platform performance.</li>
+    <li>Designed and implemented scalable data models and APIs to support high transaction volumes and a large, active user base on a ticketing platform.</li>
+    <li>Developed robust data ingestion and processing pipelines to handle millions of customer records, ticket sales, and event transactions.</li>
+    <li>Built advanced reporting and analytics dashboards for business stakeholders, leveraging real-time and historical data.</li>
+    <li>Integrated caching layers using Redis to optimize API performance and reduce latency for end users.</li>
+    <li>Implemented secure storage and authentication mechanisms for sensitive user and transaction data.</li>
+    <li>Utilized Semantic Kernel to make platform data accessible to LLMs and end users, enabling advanced AI-powered insights and automation.</li>
+    <li>Collaborated with cross-functional teams (product, QA, support) to deliver features on time and ensure high system reliability.</li>
   </ul>
-  <p><strong>Technologies:</strong> .NET MAUI, SecureStorage, Redis, Web API, JWT</p>
+  <p><strong>Technologies:</strong> .NET MAUI, C#, ASP.NET Core, Redis, SQL Server, Semantic Kernel, SecureStorage, Web APIs</p>
 </div>
 
 <div class="project-card">
-  <h3>Rockstar Games</h3>
+  <h3>Rockstar Games – Audio & Dialogue Tools Developer</h3>
   <ul>
-    <li>Audio tools developer supporting titles like <em>GTA V Online</em> and <em>Red Dead Redemption 2</em></li>
-    <li>Improved packaging, workflow tooling, and build systems</li>
-    <li>Enhanced internal UX and developer productivity tools</li>
-    <li>Optimized content pipelines for large-scale game development</li>
+    <li>Designed and developed custom audio tools for the audio and dialogue teams, enabling efficient asset management and streamlined workflows for major titles including <em>GTA V Online</em> and <em>Red Dead Redemption 2</em>.</li>
+    <li>Built web-based applications to automate data transformation from diverse formats (Excel, Word, CSV) into standardized SQL tables, ensuring data integrity and accessibility across departments.</li>
+    <li>Engineered dashboards for real-time tracking of task completion, integrating with internal task trackers and automation systems to provide actionable insights for project leads and team members.</li>
+    <li>Collaborated cross-functionally with multiple departments (audio, dialogue, QA, production) to gather requirements, iterate on tool design, and deliver solutions that improved productivity and quality.</li>
+    <li>Developed automation dashboards to monitor and report on the status of batch processes, content pipeline jobs, and asset validation, reducing manual overhead and increasing transparency.</li>
+    <li>Championed best practices in code quality, documentation, and user experience, resulting in tools that were robust, maintainable, and widely adopted across the organization.</li>
   </ul>
-  <p><strong>Technologies:</strong> Audio Development, Build Systems, Content Pipelines</p>
+  <p><strong>Technologies:</strong> C#, ASP.NET Core, SQL Server, Web APIs, JavaScript, internal task tracking systems, automation frameworks</p>
 </div>
 
 <div class="project-card">

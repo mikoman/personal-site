@@ -1,5 +1,52 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on mikomanko</title><link>https://mikomanko.io/</link><description>Personal site of a .NET developer and minimalist coder</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Wed, 15 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://mikomanko.io/index.xml" rel="self" type="application/rss+xml"/><item><title>The Art of Simplicity in Software Development</title><link>https://mikomanko.io/blog/first-post/</link><pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/first-post/</guid><description>&lt;p>In software development, we often find ourselves caught between the need for functionality and the desire for elegance. The most successful systems I&amp;rsquo;ve encountered are those that embrace simplicity not as a limitation, but as a guiding principle.&lt;/p>
-&lt;h2 id="what-simplicity-means-in-code">What Simplicity Means in Code&lt;/h2>
-&lt;p>Simplicity in software isn&amp;rsquo;t about writing fewer lines of code—it&amp;rsquo;s about writing code that&amp;rsquo;s easy to understand, maintain, and extend. When I work on .NET applications, I constantly ask myself: &amp;ldquo;Can someone else read this code and immediately understand what it does?&amp;rdquo;&lt;/p></description></item><item><title>Systems Thinking: Beyond the Code</title><link>https://mikomanko.io/blog/systems-thinking/</link><pubDate>Fri, 10 Jan 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/systems-thinking/</guid><description>&lt;p>Software development is often taught as a series of isolated skills: learn a language, master a framework, understand design patterns. But the most valuable skill I&amp;rsquo;ve developed isn&amp;rsquo;t technical—it&amp;rsquo;s the ability to think in systems.&lt;/p>
-&lt;h2 id="what-is-systems-thinking">What is Systems Thinking?&lt;/h2>
-&lt;p>Systems thinking is the practice of understanding how things influence one another within a whole. In software development, this means seeing beyond individual functions or classes to understand how they interact, how data flows, and how changes in one area affect the entire system.&lt;/p></description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on mikomanko</title>
+    <link>http://localhost:1313/</link>
+    <description>Personal site of a .NET developer and minimalist coder</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 20 Jun 2025 00:00:00 +0000</lastBuildDate>
+    
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>The Weight of Clarity</title>
+      <link>http://localhost:1313/blog/clarity/</link>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/blog/clarity/</guid>
+      <description>&lt;p&gt;We tend to celebrate speed. Speed of execution. Speed of delivery. Speed of thought. But I&amp;rsquo;ve found that the most valuable thing in any system human or technical isn’t speed. It’s clarity.&lt;/p&gt;
+&lt;p&gt;Clarity isn&amp;rsquo;t glamorous. It doesn’t win arguments in Slack or light up dashboards. But clarity is what allows ideas to scale, decisions to hold, and people to move forward without constantly looking over their shoulder.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-clarity-is-not-simplicity&#34;&gt;🎯 Clarity is not Simplicity&lt;/h2&gt;
+&lt;p&gt;Clarity is often confused with simplicity. But they&amp;rsquo;re not the same. Simplicity is the shape of something. Clarity is your ability to &lt;strong&gt;see its shape&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>The Art of Simplicity in Software Development</title>
+      <link>http://localhost:1313/blog/first-post/</link>
+      <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/blog/first-post/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;“Simplicity isn’t the absence of complexity, but the clarity to navigate it.”&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;In software development, we often find ourselves caught between the need for functionality and the desire for elegance. The most successful systems I&amp;rsquo;ve encountered are those that embrace simplicity not as a limitation, but as a guiding principle. Simplicity is not minimalism for its own sake it’s about reducing friction for the next person reading or extending your work (often your future self).&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Systems Thinking: Beyond the Code</title>
+      <link>http://localhost:1313/blog/systems-thinking/</link>
+      <pubDate>Tue, 10 Jun 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/blog/systems-thinking/</guid>
+      <description>&lt;p&gt;Software development is often taught as a series of isolated skills: learn a language, master a framework, understand design patterns. But the most valuable skill I’ve developed isn’t technical it’s the ability to think in systems.&lt;/p&gt;
+&lt;p&gt;Frameworks change. APIs evolve. But the ability to zoom out, see the shape of a problem, and reason about how everything fits together? That skill persists and scales.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-what-is-systems-thinking&#34;&gt;🧠 What is Systems Thinking?&lt;/h2&gt;
+&lt;p&gt;Systems thinking is the practice of understanding how things influence one another within a whole. It’s about looking beyond isolated inputs and outputs to recognize &lt;strong&gt;relationships&lt;/strong&gt;, &lt;strong&gt;flows&lt;/strong&gt;, &lt;strong&gt;feedback loops&lt;/strong&gt;, and &lt;strong&gt;emergent behaviors&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss> 

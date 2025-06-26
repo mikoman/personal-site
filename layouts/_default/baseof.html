@@ -15,7 +15,12 @@
 <body class="dark">
   <div class="container">
     <header>
-      <h1><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h1>
+      <div class="site-header">
+        <a href="{{ "/" | relURL }}" class="logo-link">
+          <img src="{{ "img/logo.png" | relURL }}" alt="Site Logo" class="site-logo" />
+        </a>
+        <h1><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h1>
+      </div>
       <nav>
         <a href="{{ "/about/" | relURL }}">About</a>
         <a href="{{ "/projects/" | relURL }}">Projects</a>

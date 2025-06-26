@@ -34,6 +34,7 @@ My technical expertise spans across languages, frameworks, tools, and architectu
       <li>SecureStorage (MAUI)</li>
       <li>DeepL API, Anthropic Claude</li>
       <li>LM Studio, HuggingFace Transformers</li>
+      <li>Semantic Kernel (AI/LLM data integration)</li>
     </ul>
   </div>
 
@@ -45,7 +46,7 @@ My technical expertise spans across languages, frameworks, tools, and architectu
       <li>CI/CD app distribution (internal iOS/Android)</li>
       <li>Natural language to SQL pipelines</li>
       <li>Translation workflows (.resx + Excel)</li>
-      <li>Audio development and content pipelines</li>
+      <li>Audio tools development and content pipelines</li>
     </ul>
   </div>
 
@@ -57,6 +58,7 @@ My technical expertise spans across languages, frameworks, tools, and architectu
       <li>Visual Studio / Rider / VS Code</li>
       <li>Docker (basic)</li>
       <li>Hugo static site generator</li>
+      <li>LLM tools (Cursor, Rocode, etc.)</li>
     </ul>
   </div>
 </div>
