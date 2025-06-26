@@ -1,7 +1,6 @@
 baseURL = "https://mikomanko.io/"
 languageCode = "en-us"
 title = "mikomanko"
-theme = "custom"
 
 # Pagination
 [pagination]
