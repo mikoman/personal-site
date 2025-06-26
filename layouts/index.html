@@ -10,9 +10,10 @@
   {{ if $posts }}
     {{ range $posts }}
       <div class="blog-post">
-        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <h3><a href="{{ .RelPermalink }}" class="blog-title-link">{{ .Title }}</a></h3>
         <div class="date">{{ .Date.Format "January 2, 2006" }}</div>
         <p>{{ .Summary }}</p>
+        <a href="{{ .RelPermalink }}" class="read-more">Read more &rarr;</a>
       </div>
     {{ end }}
     <p><a href="/blog/">View all posts →</a></p>
