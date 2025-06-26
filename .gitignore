@@ -60,3 +60,5 @@ yarn.lock
 # Deployment directories
 # /deploy/
 # /staging/
+
+themes/hugo-coder
