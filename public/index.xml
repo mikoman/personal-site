@@ -1,7 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on mikomanko</title><link>https://mikomanko.io/</link><description>Personal site of a .NET developer and minimalist coder</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Fri, 20 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://mikomanko.io/index.xml" rel="self" type="application/rss+xml"/><item><title>The Weight of Clarity</title><link>https://mikomanko.io/blog/clarity/</link><pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/clarity/</guid><description>&lt;p>We tend to celebrate speed: speed of execution, speed of delivery, speed of thought. I have found the most valuable thing in any system, human or technical, is clarity.&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on mikomanko</title><link>https://mikomanko.io/</link><description>Recent content in Home on mikomanko</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 20 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://mikomanko.io/index.xml" rel="self" type="application/rss+xml"/><item><title>The Weight of Clarity</title><link>https://mikomanko.io/blog/clarity/</link><pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/clarity/</guid><description>&lt;p>We tend to celebrate speed: speed of execution, speed of delivery, speed of thought. I have found the most valuable thing in any system, human or technical, is clarity.&lt;/p>
 &lt;p>Clarity is what allows ideas to scale, decisions to hold, and people to move forward without constantly looking over their shoulder. It may not win arguments in Slack or light up dashboards, yet its effect is profound.&lt;/p>
 &lt;hr>
-&lt;h2 id="-clarity-is-seeing-the-shape">🎯 Clarity is Seeing the Shape&lt;/h2>
+&lt;h2 id="-clarity-is-seeing-the-shape">
+ 🎯 Clarity is Seeing the Shape
+ &lt;a class="heading-link" href="#-clarity-is-seeing-the-shape">
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h2>
 &lt;p>Clarity is often associated with simplicity. The two are different. Simplicity is the shape of something. Clarity is your ability to &lt;strong>see its shape&lt;/strong>.&lt;/p></description></item><item><title>The Art of Simplicity in Software Development</title><link>https://mikomanko.io/blog/first-post/</link><pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/first-post/</guid><description>&lt;blockquote>
 &lt;p>“Simplicity isn’t the absence of complexity, but the clarity to navigate it.”&lt;/p>&lt;/blockquote>
 &lt;hr>
@@ -9,5 +15,11 @@
 &lt;p>Writing simple code is an act of empathy. As development teams grow and codebases live for years, our primary audience is other developers. A focus on simplicity respects their time and cognitive energy, leading to a more collaborative and effective environment.&lt;/p></description></item><item><title>Systems Thinking: Beyond the Code</title><link>https://mikomanko.io/blog/systems-thinking/</link><pubDate>Tue, 10 Jun 2025 00:00:00 +0000</pubDate><guid>https://mikomanko.io/blog/systems-thinking/</guid><description>&lt;p>Software development is often taught as a series of isolated skills: learning a language, mastering a framework, or understanding design patterns. I have found the ability to think in systems to be the most valuable and durable skill.&lt;/p>
 &lt;p>Frameworks change and APIs evolve. The ability to zoom out, see the shape of a problem, and reason about how everything fits together is a skill that persists and scales.&lt;/p>
 &lt;hr>
-&lt;h2 id="-what-is-systems-thinking">🧠 What is Systems Thinking?&lt;/h2>
+&lt;h2 id="-what-is-systems-thinking">
+ 🧠 What is Systems Thinking?
+ &lt;a class="heading-link" href="#-what-is-systems-thinking">
+ &lt;i class="fa-solid fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h2>
 &lt;p>Systems thinking is the practice of understanding how things influence one another within a whole. It involves looking at the &lt;strong>relationships&lt;/strong>, &lt;strong>flows&lt;/strong>, &lt;strong>feedback loops&lt;/strong>, and &lt;strong>emergent behaviors&lt;/strong> that arise from the interaction of parts.&lt;/p></description></item></channel></rss>

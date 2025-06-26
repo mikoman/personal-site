@@ -1,6 +1,9 @@
 baseURL = "https://mikomanko.io/"
-languageCode = "en-us"
 title = "mikomanko"
+theme = "hugo-coder"
+languageCode = "en"
+defaultContentLanguage = "en"
+enableEmoji = true
 
 # Pagination
 [pagination]
@@ -20,6 +23,8 @@ summaryLength = 200
 
 # Markup settings
 [markup]
+  [markup.highlight]
+    noClasses = false
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
@@ -29,11 +34,45 @@ ignoreLogs = ['warning-goldmark-raw-html']
 
 # Site parameters
 [params]
+  author = "Miko Manko"
   description = "Personal site of a .NET developer and minimalist coder"
-  author = "mikomanko"
-  github = "https://github.com/mikoman"
-  linkedin = "https://www.linkedin.com/in/nikolaosmanko/"
-  email = "komanmi@proton.me"
+  keywords = "blog,developer,personal"
+  info = [".NET Developer", "Curious Mind", "Dot-Connector"]
+  dateFormat = "January 2, 2006"
+  since = 2025
+  colorScheme = "auto"
+  hideColorSchemeToggle = false
+  maxSeeAlsoItems = 5
+  customCSS = []
+  customSCSS = []
+  customJS = []
+  customRemoteJS = []
+
+  [[params.social]]
+  name = "Github"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/mikoman/"
+
+  [[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 2
+  url = "https://www.linkedin.com/in/nikolaosmanko/"
+
+  [[params.social]]
+  name = "Email"
+  icon = "fa-solid fa-envelope fa-2x"
+  weight = 3
+  url = "mailto:komanmi@proton.me"
+
+  [[params.social]]
+  name = "RSS"
+  icon = "fa-solid fa-rss fa-2x"
+  weight = 4
+  url = "https://mikomanko.io/index.xml"
+  rel = "alternate"
+  type = "application/rss+xml"
 
 # Menu
 [menu]
@@ -73,3 +112,37 @@ ignoreLogs = ['warning-goldmark-raw-html']
 
 [outputs]
   section = ["HTML", "RSS"]
+
+[taxonomies]
+category = "categories"
+series = "series"
+tag = "tags"
+author = "authors"
+
+[languages.en]
+languageName = ":uk:"
+
+[[languages.en.menu.main]]
+name = "About"
+weight = 1
+url = "about/"
+
+[[languages.en.menu.main]]
+name = "Projects"
+weight = 2
+url = "projects/"
+
+[[languages.en.menu.main]]
+name = "Skills"
+weight = 3
+url = "skills/"
+
+[[languages.en.menu.main]]
+name = "Blog"
+weight = 4
+url = "blog/"
+
+[[languages.en.menu.main]]
+name = "Contact"
+weight = 5
+url = "contact/"

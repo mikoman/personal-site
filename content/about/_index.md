@@ -2,6 +2,11 @@
 title: "About"
 ---
 
-I'm a .NET developer based in Edinburgh with a focus on cross-platform development, systems thinking, and elegant solutions. My work ranges from building user-facing apps to designing backend systems that scale.
+I’m a .NET developer based in Edinburgh. I thrive at the intersection of creative chaos and systems thinking, building elegant, user-facing applications and scalable backend systems. By questioning established patterns, I can focus on clarity, maintainability, and the big picture to deliver solutions that are both robust and authentic.
 
-I care deeply about clarity, maintainability, and understanding the big picture behind every line of code.
+
+
+> "Chaos is rejecting all you have learned, Chaos is being yourself."
+>
+> — Emil Cioran
+
