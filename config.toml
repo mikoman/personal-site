@@ -1,0 +1,11 @@
+
+baseURL = "https://mikomanko.io/"
+languageCode = "en-us"
+title = "mikomanko"
+theme = "custom"
+[pagination]
+  pagerSize = 5
+enableRobotsTXT = true
+[params]
+    description = "Personal site of a .NET developer and minimalist coder"
+    author = "mikomanko"
