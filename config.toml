@@ -32,9 +32,9 @@ ignoreLogs = ['warning-goldmark-raw-html']
 [params]
   description = "Personal site of a .NET developer and minimalist coder"
   author = "mikomanko"
-  github = "https://github.com/your-username"
-  linkedin = "https://linkedin.com/in/your-profile"
-  email = "you@example.com"
+  github = "https://github.com/mikoman"
+  linkedin = "https://www.linkedin.com/in/nikolaosmanko/"
+  email = "komanmi@proton.me"
 
 # Menu
 [menu]

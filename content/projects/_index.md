@@ -33,7 +33,7 @@ Here are some of the projects I've worked on, ranging from user-facing applicati
 </div>
 
 <div class="project-card">
-  <h3>macOS Software Inventory & Restore Script</h3>
+  <h3>Mac Setup Automation Toolkit</h3>
   <ul>
     <li>Python script for indexing and restoring installed apps and Homebrew packages on macOS</li>
     <li>Provides an interactive Tkinter GUI for selecting Homebrew packages during restore</li>
@@ -43,7 +43,7 @@ Here are some of the projects I've worked on, ranging from user-facing applicati
 </div>
 
 <div class="project-card">
-  <h3>AppDistroNet</h3>
+  <h3>Enterprise Mobile App Distribution Portal</h3>
   <ul>
     <li>ASP.NET Core 8+ web app to distribute .ipa and .apk files within an organization</li>
     <li>Supports QR codes, REST APIs, CI/CD integration, and admin dashboards</li>
@@ -53,7 +53,7 @@ Here are some of the projects I've worked on, ranging from user-facing applicati
 </div>
 
 <div class="project-card">
-  <h3>SQL Schema Vectorization & NL Query Tool</h3>
+  <h3>AI-Powered SQL Data Explorer</h3>
   <ul>
     <li>Python toolkit that vectorizes MS SQL schema and allows natural language querying using LLMs</li>
     <li>Embedding with Sentence-Transformers + vector search with ChromaDB</li>
@@ -64,7 +64,7 @@ Here are some of the projects I've worked on, ranging from user-facing applicati
 </div>
 
 <div class="project-card">
-  <h3>ResXTranslator</h3>
+  <h3>Automated Resource File Translator</h3>
   <ul>
     <li>Minimalistic .NET 6 tool to translate `.resx` files using the DeepL API</li>
     <li>Exports translations to Excel (via EPPlus)</li>

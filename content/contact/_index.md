@@ -6,20 +6,18 @@ title: "Contact"
 If you'd like to talk code, philosophy, or collaboration — feel free to reach out.
 
 <div class="contact-links">
-  <a href="mailto:you@example.com" class="contact-link">
+  <a href="mailto:komanmi+iosite@proton.me" class="contact-link">
     <span class="icon">📧</span>
-    <span>Email: you@example.com</span>
+    <span>Email: komanmi@proton.me</span>
   </a>
   
-  <a href="https://github.com/your-username" class="contact-link" target="_blank" rel="noopener">
+  <a href="https://github.com/mikoman" class="contact-link" target="_blank" rel="noopener">
     <span class="icon">🐙</span>
-    <span>GitHub: github.com/your-username</span>
+    <span>GitHub: https://github.com/mikoman</span>
   </a>
   
-  <a href="https://linkedin.com/in/your-profile" class="contact-link" target="_blank" rel="noopener">
+  <a href="https://www.linkedin.com/in/nikolaosmanko/" class="contact-link" target="_blank" rel="noopener">
     <span class="icon">🔗</span>
-    <span>LinkedIn: linkedin.com/in/your-profile</span>
+    <span>LinkedIn: https://www.linkedin.com/in/nikolaosmanko/</span>
   </a>
 </div>
-
-<p><em>Note: Please replace the placeholder contact information with your actual details before deploying.</em></p>

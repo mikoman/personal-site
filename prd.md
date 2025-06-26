@@ -111,10 +111,9 @@ To create a clean, modern, dark-mode-enabled personal website hosted on Hostinge
 **Purpose:** Provide contact details for networking and collaboration
 
 **Fields:**
-
-* Email: `you@example.com` (to be replaced by owner)
-* GitHub: [https://github.com/your-username](https://github.com/your-username)
-* LinkedIn: [https://linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+* Email: `komanmi@proton.me` (to be replaced by owner)
+* GitHub: [https://github.com/mikoman](https://github.com/mikoman)
+* LinkedIn: [https://www.linkedin.com/in/nikolaosmanko/](https://www.linkedin.com/in/nikolaosmanko/)
 
 ---
 

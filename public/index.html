@@ -22,7 +22,17 @@
         </a>
         <h1><a href="/">mikomanko</a></h1>
       </div>
-      <nav>
+      <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/skills/">Skills</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
         <a href="/about/">About</a>
         <a href="/projects/">Projects</a>
         <a href="/skills/">Skills</a>
@@ -83,5 +93,19 @@
       <p>&copy; 2025 mikomanko</p>
     </footer>
   </div>
+  <script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var hamburger = document.getElementById('hamburger');
+    var mobileNav = document.getElementById('mobile-nav');
+    hamburger.addEventListener('click', function() {
+      var expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+      mobileNav.setAttribute('aria-hidden', expanded);
+      hamburger.classList.toggle('is-active');
+      mobileNav.classList.toggle('is-open');
+      document.body.classList.toggle('nav-open');
+    });
+  });
+  </script>
 </body>
 </html>
