@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-17T17:10:05+00:00",
+  "title": "Design System: mikomanko",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Map Paper",
+        "canonical": "#F4F4F1",
+        "oklch": "oklch(96.6% 0.004 106.5)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252523",
+          "#424240",
+          "#61615F",
+          "#828280",
+          "#A5A5A2",
+          "#C9C9C6",
+          "#EFEFEC"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Shaded Paper",
+        "canonical": "#EAEAE5",
+        "oklch": "oklch(93.6% 0.007 106.5)",
+        "tonalRamp": [
+          "#0B0B08",
+          "#252522",
+          "#42423E",
+          "#61615D",
+          "#83837E",
+          "#A5A5A1",
+          "#C9C9C5",
+          "#EFEFEA"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Station White",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Line Ink",
+        "canonical": "#121212",
+        "oklch": "oklch(18.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#44443F",
+        "oklch": "oklch(38.5% 0.008 106.8)",
+        "tonalRamp": [
+          "#0B0B08",
+          "#252521",
+          "#42423D",
+          "#62625C",
+          "#83837D",
+          "#A5A5A0",
+          "#C9CAC3",
+          "#EFEFE9"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "#66665F",
+        "oklch": "oklch(50.8% 0.011 106.8)",
+        "tonalRamp": [
+          "#0C0B07",
+          "#26251F",
+          "#42423C",
+          "#62625B",
+          "#83837C",
+          "#A6A69E",
+          "#CACAC2",
+          "#EFEFE7"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Unbuilt Track",
+        "canonical": "#D9D9D2",
+        "oklch": "oklch(88.3% 0.009 106.6)",
+        "tonalRamp": [
+          "#0C0B07",
+          "#252520",
+          "#42423D",
+          "#62625C",
+          "#83837C",
+          "#A5A59F",
+          "#CACAC3",
+          "#EFEFE8"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Unreached Grey",
+        "canonical": "#BDBDB5",
+        "oklch": "oklch(79.6% 0.011 106.6)",
+        "tonalRamp": [
+          "#0C0B07",
+          "#26251F",
+          "#42423C",
+          "#62625B",
+          "#83837B",
+          "#A6A69E",
+          "#CACAC2",
+          "#EFEFE7"
+        ]
+      },
+      "l-main": {
+        "role": "primary",
+        "displayName": "Career Line",
+        "canonical": "#121212",
+        "oklch": "oklch(18.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "l-net": {
+        "role": "secondary",
+        "displayName": "Network Blue",
+        "canonical": "#2457E6",
+        "oklch": "oklch(51.9% 0.223 264.5)",
+        "tonalRamp": [
+          "#000036",
+          "#01007B",
+          "#0423B5",
+          "#1D4EDD",
+          "#4076FF",
+          "#77A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "l-ai": {
+        "role": "tertiary",
+        "displayName": "Signal Red",
+        "canonical": "#E0452B",
+        "oklch": "oklch(61.0% 0.196 32.1)",
+        "tonalRamp": [
+          "#1E0100",
+          "#4A0600",
+          "#7D1100",
+          "#B31D00",
+          "#DF442A",
+          "#FF745B",
+          "#FFB3A4",
+          "#FFE9E4"
+        ]
+      },
+      "l-web": {
+        "role": "tertiary",
+        "displayName": "Track Green",
+        "canonical": "#13945F",
+        "oklch": "oklch(58.9% 0.132 158.6)",
+        "tonalRamp": [
+          "#000F06",
+          "#002E1A",
+          "#005030",
+          "#007448",
+          "#1E9A64",
+          "#4EBE86",
+          "#75E3A9",
+          "#C3FFDC"
+        ]
+      },
+      "l-tools": {
+        "role": "tertiary",
+        "displayName": "Depot Violet",
+        "canonical": "#7A4FD8",
+        "oklch": "oklch(54.9% 0.199 293.1)",
+        "tonalRamp": [
+          "#0F002A",
+          "#2D0063",
+          "#4D0E9F",
+          "#6B3DC5",
+          "#8B62EC",
+          "#AA8FFF",
+          "#CBBFFF",
+          "#EFECFF"
+        ]
+      },
+      "l-data": {
+        "role": "tertiary",
+        "displayName": "Ballast Grey",
+        "canonical": "#8C8C85",
+        "oklch": "oklch(63.8% 0.010 106.7)",
+        "tonalRamp": [
+          "#0C0B07",
+          "#252520",
+          "#42423C",
+          "#62625B",
+          "#83837C",
+          "#A5A69E",
+          "#CACAC2",
+          "#EFEFE7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero name and the 404 heading. Mobile: clamp(3.5rem, 17vw, 4.5rem). Short screens: clamp(3.5rem, 8vw, 5rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles. Each one sits on a station on the rail."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Employer names at each stop."
+      },
+      "repo": {
+        "displayName": "Repo",
+        "purpose": "Repository names on project branches. Nothing else uses Overpass Mono."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Section leads and the 404 message, in Graphite, 52ch at most."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Facts, descriptions, and the hero intro. Running text stays between 44ch and 64ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Line keys, change swatch names, and project metadata with tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "masthead-hairline",
+        "value": "0 1px 0 var(--rule)",
+        "purpose": "A 1px rule under the masthead after 24px of scroll. It is not a lift."
+      },
+      {
+        "name": "label-halo",
+        "value": "text-shadow: 0 0 3px var(--paper), 0 0 3px var(--paper), 0 0 6px var(--paper)",
+        "purpose": "Keeps HTML map labels legible where they cross a line."
+      },
+      {
+        "name": "map-ground-shadow",
+        "value": "THREE.ShadowMaterial({ color: 0x1a1a14, opacity: 0.13 }), PCFSoftShadowMap, sun at (-10, 26, 14)",
+        "purpose": "The only cast shadow. It grounds the 3D tubes and pucks on the paper plane in the hero map."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one custom curve (--ease-out). Movement and growth use it."
+      },
+      {
+        "name": "colour-change",
+        "value": "0.2s ease",
+        "purpose": "Text colour, underline colour, and the button fill change."
+      },
+      {
+        "name": "press",
+        "value": "transform 0.3s var(--ease-out), scale(0.97)",
+        "purpose": "The primary button press."
+      },
+      {
+        "name": "masthead-fill",
+        "value": "background-color 0.3s ease, box-shadow 0.3s ease",
+        "purpose": "The masthead turns to paper after 24px of scroll."
+      },
+      {
+        "name": "underline-grow",
+        "value": "transform 0.35s var(--ease-out)",
+        "purpose": "The nav underline grows from the left. Key swatches stretch to 1.25x. Branch discs grow to 1.18x."
+      },
+      {
+        "name": "station-reach",
+        "value": "border-color 0.4s ease, background-color 0.4s ease",
+        "purpose": "A station turns ink when the scroll-drawn rail reaches it."
+      },
+      {
+        "name": "branch-shift",
+        "value": "transform 0.4s var(--ease-out)",
+        "purpose": "The repository name moves 8px right on hover or focus."
+      },
+      {
+        "name": "canvas-fade",
+        "value": "opacity 0.6s ease",
+        "purpose": "The WebGL canvas fades in when it is ready."
+      },
+      {
+        "name": "branch-draw",
+        "value": "stroke-dashoffset 100 to 0, 0.7s var(--ease-out)",
+        "purpose": "The branch stroke draws again on hover."
+      },
+      {
+        "name": "line-draw-in",
+        "value": "1.3s per line, cubic ease-out, start delays 0.15s plus 0, 0.55, 0.7, 0.85, 1.0s",
+        "purpose": "Hero map lines draw in on load."
+      },
+      {
+        "name": "focus-lift",
+        "value": "exponential smoothing, rate 6 per second, lift 1.5 map units",
+        "purpose": "The active line lifts and the others fade in the hero map."
+      },
+      {
+        "name": "trains",
+        "value": "2.2 map units per second",
+        "purpose": "White pill trains run each finished line."
+      },
+      {
+        "name": "camera-sway",
+        "value": "azimuth +/- 2.5 deg, sin(t * 0.12)",
+        "purpose": "A slow idle sway of the hero camera."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition durations 0.01ms, no draw-in, no trains, no tilt, no sway",
+        "purpose": "Applies under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "skills-3col",
+        "value": "max-width: 1100px",
+        "purpose": "Skill lines go from five columns to three."
+      },
+      {
+        "name": "stack",
+        "value": "max-width: 860px",
+        "purpose": "Experience stops stack. The flat map moves to the top. The hero hint hides."
+      },
+      {
+        "name": "sticky-heads",
+        "value": "min-width: 861px",
+        "purpose": "Stop names stay sticky, 104px from the top."
+      },
+      {
+        "name": "mobile",
+        "value": "max-width: 640px",
+        "purpose": "--rail-x 22px, --content-x 56px, --line-w 6px, display clamp(3.5rem, 17vw, 4.5rem), masthead 60px, wordmark text hidden, one skill column."
+      },
+      {
+        "name": "short-laptop",
+        "value": "max-height: 760px and min-width: 861px",
+        "purpose": "Display drops to clamp(3.5rem, 8vw, 5rem) and hero gaps tighten."
+      },
+      {
+        "name": "map-wide",
+        "value": "hero aspect >= 1.05 (JS)",
+        "purpose": "The 3D map fits right of the hero copy. Below it, the map runs edge to edge near the top."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one solid action: an ink pill that turns Network Blue on hover.",
+      "html": "<a class=\"ds-button\" href=\"#\">See the work</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; background: var(--ink, #121212); color: var(--paper, #F4F4F1); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; font-weight: 800; letter-spacing: 0.01em; text-decoration: none; border-radius: 999px; transition: background-color 0.2s ease, transform 0.3s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-button:hover { background: var(--l-net, #2457E6); } .ds-button:active { transform: scale(0.97); } .ds-button:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "The secondary action and inline link: bold text with a quiet underline that darkens on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Email me</a>",
+      "css": ".ds-text-link { color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-color: var(--rule, #D9D9D2); transition: text-decoration-color 0.2s ease; } .ds-text-link:hover { text-decoration-color: currentColor; } .ds-text-link:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Fixed bar with the M route mark and four section links. Shown in its scrolled state.",
+      "html": "<header class=\"ds-masthead\"><a class=\"ds-wordmark\" href=\"#\"><svg class=\"ds-wordmark-mark\" viewBox=\"0 0 40 34\" aria-hidden=\"true\"><path class=\"ds-mark-line\" d=\"M6 28V6l14 14L34 6v22\"/><circle cx=\"6\" cy=\"6\" r=\"4.2\"/><circle cx=\"34\" cy=\"6\" r=\"4.2\"/><circle cx=\"20\" cy=\"20\" r=\"4.2\"/><circle cx=\"6\" cy=\"28\" r=\"4.2\"/><circle cx=\"34\" cy=\"28\" r=\"4.2\"/></svg><span>mikomanko</span></a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"true\">Work</a><a href=\"#\">Projects</a><a href=\"#\">Skills</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; padding: 0 clamp(16px, 3vw, 40px); background: var(--paper, #F4F4F1); box-shadow: 0 1px 0 var(--rule, #D9D9D2); color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); } .ds-wordmark { display: inline-flex; align-items: center; gap: 10px; color: inherit; font-size: 1.125rem; font-weight: 900; letter-spacing: -0.02em; text-decoration: none; } .ds-wordmark-mark { width: 34px; height: 29px; fill: var(--white, #FFFFFF); stroke: var(--ink, #121212); stroke-width: 2.6; overflow: visible; } .ds-mark-line { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; } .ds-nav { display: flex; gap: clamp(14px, 2.4vw, 32px); } .ds-nav a { position: relative; padding: 6px 0; color: inherit; font-size: 0.9375rem; font-weight: 700; text-decoration: none; } .ds-nav a::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--ink, #121212); border-radius: 3px; transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-nav a:hover::after, .ds-nav a[aria-current=\"true\"]::after { transform: scaleX(1); } .ds-wordmark:focus-visible, .ds-nav a:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Line Keys",
+      "kind": "chip",
+      "refersTo": "legend-key",
+      "description": "Map key buttons with a round-ended swatch. Hover, focus, or pressed state darkens the text and stretches the swatch.",
+      "html": "<div class=\"ds-legend\"><button type=\"button\" class=\"ds-legend-item\" style=\"--line: var(--l-main, #121212)\">Career</button><button type=\"button\" class=\"ds-legend-item\" aria-pressed=\"true\" style=\"--line: var(--l-net, #2457E6)\">.NET &amp; mobile</button><button type=\"button\" class=\"ds-legend-item\" style=\"--line: var(--l-ai, #E0452B)\">AI &amp; agents</button><button type=\"button\" class=\"ds-legend-item\" style=\"--line: var(--l-web, #13945F)\">Web &amp; scripting</button><button type=\"button\" class=\"ds-legend-item\" style=\"--line: var(--l-tools, #7A4FD8)\">Tools &amp; delivery</button></div>",
+      "css": ".ds-legend { display: flex; flex-wrap: wrap; gap: 2px 22px; } .ds-legend-item { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; padding: 0; border: 0; background: none; color: var(--ink-2, #44443F); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 0.875rem; font-weight: 700; cursor: pointer; transition: color 0.2s ease; } .ds-legend-item::before { content: \"\"; width: 28px; height: 6px; background: var(--line); border-radius: 6px; transform-origin: left center; transition: transform 0.35s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-legend-item:hover, .ds-legend-item:focus-visible, .ds-legend-item[aria-pressed=\"true\"] { color: var(--ink, #121212); } .ds-legend-item:hover::before, .ds-legend-item:focus-visible::before, .ds-legend-item[aria-pressed=\"true\"]::before { transform: scaleX(1.25); } .ds-legend-item:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Experience Stop",
+      "kind": "custom",
+      "refersTo": "station",
+      "description": "A job as a station on the ink rail: name and role on the left, dash-led facts and change swatches on the right.",
+      "html": "<div class=\"ds-stop-wrap\"><span class=\"ds-rail\"></span><div class=\"ds-stop\"><span class=\"ds-station\"></span><div><h3 class=\"ds-stop-name\">Fanbase</h3><p class=\"ds-stop-desc\">Ticketing platform</p></div><div><ul class=\"ds-facts\"><li>Ported the Xamarin app to a .NET MAUI architecture.</li><li>Added Redis caching to reduce API latency.</li></ul><p class=\"ds-change\"><span class=\"ds-change-label\">Change for</span><span class=\"ds-swatch\" style=\"--line: var(--l-net, #2457E6)\">.NET MAUI</span><span class=\"ds-swatch\" style=\"--line: var(--l-data, #8C8C85)\">Redis</span><span class=\"ds-swatch\" style=\"--line: var(--l-ai, #E0452B)\">Semantic Kernel</span></p></div></div></div>",
+      "css": ".ds-stop-wrap { position: relative; padding: 32px 24px 32px 140px; background: var(--paper, #F4F4F1); color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; line-height: 1.6; } .ds-rail { position: absolute; left: 52px; top: 0; bottom: 0; width: 8px; background: var(--ink, #121212); border-radius: 8px; } .ds-stop { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(32px, 5vw, 80px); } .ds-station { position: absolute; left: -84px; top: calc(clamp(1.5rem, 2.3vw, 2rem) * 0.6); width: 24px; height: 24px; margin-left: -12px; background: var(--white, #FFFFFF); border: 6px solid var(--ink, #121212); border-radius: 50%; box-sizing: border-box; } .ds-stop-name { margin: 0; font-size: clamp(1.5rem, 2.3vw, 2rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; } .ds-stop-desc { margin: 6px 0 0; color: var(--ink-2, #44443F); font-weight: 500; } .ds-facts { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; } .ds-facts li { position: relative; padding-left: 26px; } .ds-facts li::before { content: \"\"; position: absolute; left: 0; top: 0.78em; width: 12px; height: 3px; background: var(--ink, #121212); border-radius: 3px; } .ds-change { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 18px; margin: 24px 0 0; font-size: 0.875rem; } .ds-change-label { color: var(--ink-3, #66665F); font-weight: 700; } .ds-swatch { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; } .ds-swatch::before { content: \"\"; width: 14px; height: 5px; background: var(--line); border-radius: 5px; }"
+    },
+    {
+      "name": "Project Branch",
+      "kind": "custom",
+      "refersTo": "project-branch-name",
+      "description": "A repository leaves the rail at 45 degrees on its field colour. Hover fills the branch disc, shifts the name, and redraws the line.",
+      "html": "<div class=\"ds-branch-wrap\"><span class=\"ds-rail\"></span><div class=\"ds-branch\" style=\"--line: var(--l-ai, #E0452B)\"><svg class=\"ds-branch-line\" viewBox=\"0 0 72 40\" aria-hidden=\"true\"><path d=\"M0 0 L40 40 H72\"/></svg><h3 class=\"ds-branch-name\"><a href=\"#\"><span class=\"ds-branch-label\">agentic-dotnet<svg class=\"ds-icon-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 12 12 4M5.5 4H12v6.5\"/></svg></span></a></h3><p class=\"ds-branch-desc\">One directory for coding-agent configuration. Shared instructions, skills, and install scripts.</p><p class=\"ds-branch-meta\"><span>JavaScript</span><span>Shell</span><span>Python</span></p></div></div>",
+      "css": ".ds-branch-wrap { position: relative; padding: 48px 24px 32px 140px; background: var(--paper, #F4F4F1); color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; line-height: 1.6; } .ds-rail { position: absolute; left: 52px; top: 0; bottom: 0; width: 8px; background: var(--ink, #121212); border-radius: 8px; } .ds-branch { position: relative; max-width: 820px; } .ds-branch-line { position: absolute; left: -84px; top: -17px; width: 72px; height: 40px; overflow: visible; fill: none; stroke: var(--line); stroke-width: 7px; stroke-linecap: round; stroke-linejoin: round; } .ds-branch-line path { vector-effect: non-scaling-stroke; stroke-dasharray: 100; stroke-dashoffset: 0; } .ds-branch::before { content: \"\"; position: absolute; left: -20px; top: 12px; width: 22px; height: 22px; margin-left: -11px; box-sizing: border-box; background: var(--white, #FFFFFF); border: 6px solid var(--ink, #121212); border-radius: 50%; z-index: 1; transition: background-color 0.25s ease, transform 0.35s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-branch-name { margin: 0; font-family: var(--font-mono, 'Overpass Mono', ui-monospace, Menlo, monospace); font-size: clamp(1.375rem, 2.4vw, 1.875rem); font-weight: 600; line-height: 1.5; letter-spacing: -0.02em; } .ds-branch-name a { color: inherit; text-decoration: none; } .ds-branch-label { display: inline-flex; align-items: center; gap: 12px; transition: transform 0.4s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-icon-arrow { width: 0.7em; height: 0.7em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.35; transition: opacity 0.25s ease, transform 0.4s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-branch-desc { margin: 8px 0 0; max-width: 64ch; color: var(--ink-2, #44443F); } .ds-branch-meta { display: flex; flex-wrap: wrap; align-items: center; row-gap: 4px; margin: 12px 0 0; color: var(--ink-3, #66665F); font-size: 0.875rem; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-branch-meta > span + span::before { content: \"\"; display: inline-block; width: 4px; height: 4px; margin: 0 10px; vertical-align: 0.2em; background: currentColor; border-radius: 50%; } .ds-branch:hover::before, .ds-branch:focus-within::before { background: var(--line); transform: scale(1.18); } .ds-branch:hover .ds-branch-label, .ds-branch:focus-within .ds-branch-label { transform: translateX(8px); } .ds-branch:hover .ds-icon-arrow, .ds-branch:focus-within .ds-icon-arrow { opacity: 1; transform: translate(2px, -2px); } .ds-branch:hover .ds-branch-line path { animation: ds-branch-draw 0.7s var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-branch-name a:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; border-radius: 2px; } @keyframes ds-branch-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }"
+    },
+    {
+      "name": "Skill Line",
+      "kind": "custom",
+      "refersTo": "station",
+      "description": "One field as a vertical line in its colour, with each skill as a ringed stop.",
+      "html": "<section class=\"ds-line\" style=\"--line: var(--l-net, #2457E6)\"><h3 class=\"ds-line-name\">.NET &amp; mobile</h3><ul class=\"ds-line-stops\"><li>C#</li><li>ASP.NET Core</li><li>.NET MAUI</li><li>Blazor</li><li>Entity Framework Core</li></ul></section>",
+      "css": ".ds-line { max-width: 220px; padding: 16px; background: var(--paper, #F4F4F1); color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; } .ds-line-name { margin: 0; font-size: 1.0625rem; font-weight: 900; line-height: 1.3; letter-spacing: -0.01em; } .ds-line-stops { position: relative; display: grid; gap: 14px; margin: 18px 0 0; padding: 0 0 0 30px; list-style: none; } .ds-line-stops::before { content: \"\"; position: absolute; left: 7px; top: 4px; bottom: 4px; width: 6px; background: var(--line); border-radius: 6px; } .ds-line-stops li { position: relative; font-weight: 500; line-height: 1.35; } .ds-line-stops li::before { content: \"\"; position: absolute; left: -30px; top: 0.1em; width: 20px; height: 20px; box-sizing: border-box; background: var(--white, #FFFFFF); border: 4px solid var(--ink, #121212); border-radius: 50%; transform: scale(0.75); }"
+    },
+    {
+      "name": "Contact Terminus",
+      "kind": "custom",
+      "refersTo": "terminus",
+      "description": "The rail ends at a round-ended ink bar under the last section title. The email address is the largest link on the page.",
+      "html": "<div class=\"ds-terminus-wrap\"><span class=\"ds-rail ds-rail-end\"></span><h2 class=\"ds-section-title\"><span class=\"ds-terminus\"></span>Contact</h2><p class=\"ds-lead\">End of the line. Write to me about code, systems, or philosophy.</p><a class=\"ds-contact-email\" href=\"#\">name@example.com</a></div>",
+      "css": ".ds-terminus-wrap { position: relative; padding: 40px 24px 40px 140px; background: var(--paper, #F4F4F1); color: var(--ink, #121212); font-family: var(--font, Overpass, ui-sans-serif, system-ui, sans-serif); font-size: 1.0625rem; line-height: 1.6; } .ds-rail { position: absolute; left: 52px; width: 8px; background: var(--ink, #121212); border-radius: 8px; } .ds-rail-end { top: 0; height: calc(40px + clamp(2.5rem, 5.2vw, 4rem) * 0.5); } .ds-section-title { position: relative; margin: 0; font-size: clamp(2.5rem, 5.2vw, 4rem); font-weight: 900; line-height: 1; letter-spacing: -0.03em; } .ds-terminus { position: absolute; left: -84px; top: 0.5em; width: 56px; height: 14px; margin-left: -28px; margin-top: -7px; background: var(--ink, #121212); border-radius: 14px; } .ds-lead { margin: 16px 0 0; max-width: 52ch; color: var(--ink-2, #44443F); font-size: 1.1875rem; } .ds-contact-email { display: inline-block; margin-top: 40px; color: inherit; font-size: clamp(2rem, 6.4vw, 5.25rem); font-weight: 900; line-height: 1.05; letter-spacing: -0.035em; text-decoration: underline; text-decoration-thickness: 0.08em; text-underline-offset: 0.14em; text-decoration-color: var(--l-net, #2457E6); overflow-wrap: anywhere; transition: color 0.2s ease; } .ds-contact-email:hover { color: var(--l-net, #2457E6); } .ds-contact-email:focus-visible { outline: 3px solid var(--l-net, #2457E6); outline-offset: 3px; border-radius: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Branch Line",
+    "overview": "The site draws one career as a transit network. A near-black main line carries the three jobs as stations. Coloured branch lines carry the public repositories, and each colour names one field of work. The reader follows a line from station to station. There is no grid of cards to scan.\n\nEverything on the page is a line, a disc, or a bar with round ends. Lines turn only at 45°. One rail runs the full height of the page, from the bottom of the hero to the Contact terminus, and scroll draws it in ink. Names are heavy Overpass, a face from highway signage, so headings read like platform signs. Text stays in ink tones. Colour belongs to the lines.\n\nDensity is low. Large gaps between sections let the rail run long. The page is flat paper, and it is light only. Depth appears in one place: the hero map, a 3D model of the network. There, attention makes depth. Focus lifts one line and fades the others.",
+    "keyCharacteristics": [
+      "Cool paper ground, near-black ink, and five field colours used as graphics only.",
+      "One family, Overpass, in heavy weights. Overpass Mono marks repository names only.",
+      "One continuous rail with stations, branches, and a terminus.",
+      "45° turns, round caps, and white discs with thick ink rings.",
+      "A flat page. Depth only in the WebGL hero, driven by focus.",
+      "Complete without JavaScript or WebGL, and calm under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Field Rule",
+        "body": "Each line colour names one field of work. That name holds in every place: map, key, branch, swatch, and skill line. A branch meets the career line only at a job that used that field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Graphics-Only Rule",
+        "body": "Line colours draw lines, swatches, discs, and underlines. They never colour text at rest. Signal Red, Track Green, and Ballast Grey fail 4.5:1 on Map Paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Signal Rule",
+        "body": "Network Blue is the only colour for interaction state. No other line colour shows hover, focus, or selection.",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Sign Rule",
+        "body": "Every name and heading uses Overpass 900 with negative tracking, from -0.02em to -0.035em. Size and weight make the hierarchy, not a second face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Code Name Rule",
+        "body": "Overpass Mono marks repository names only, because they are code identifiers. Employers, skills, and tech names stay in Overpass.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ink Tone Rule",
+        "body": "Secondary text steps down in ink tone, not in hue: Graphite for leads and descriptions, Pencil for metadata, captions, and hints.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Rail Rule",
+        "body": "Every section hangs on the same rail. A section title sits on an interchange station. Entries sit on smaller stations or branch off at 45°. The rail ends at a terminus bar in the last section.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Surfaces on the page never lift. The rail, weight, and space make the order, not shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Depth Through Focus Rule",
+        "body": "In the hero map, focus makes depth. The active line lifts 1.5 map units. Other branches fade to 0.16 opacity, and the career line fades to 0.34. Labels on faded lines drop to 0.35.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Round Cap Rule",
+        "body": "Every bar drawn on the page ends round. Its radius equals its thickness.",
+        "section": "shapes"
+      },
+      {
+        "name": "The 45° Rule",
+        "body": "A line changes direction by 45° at a time. Lines can cross the main line square at a station, but a single line never bends more than 45° at one corner.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do set names and headings in Overpass 900 with negative tracking (-0.02em to -0.035em), in Line Ink (#121212) on Map Paper (#F4F4F1).",
+      "Do give a new field its own line colour. Use that colour for that field in every place: map, key, branch, swatch, and skill line.",
+      "Do hang new sections on the one rail. Put an interchange station on the title, and a smaller station or a 45° branch on each entry.",
+      "Do end every drawn bar with a round cap whose radius equals its thickness.",
+      "Do show hover, focus, and selection in Network Blue (#2457E6). Use a 3px focus ring with a 3px offset.",
+      "Do keep the page complete without JavaScript or WebGL: a full ink rail, ink-ringed stations, and the flat SVG map.",
+      "Do honour `prefers-reduced-motion`: no draw-in, no trains, no tilt or sway, and near-zero transitions."
+    ],
+    "donts": [
+      "Don't colour text at rest with a line colour. Signal Red (3.77:1), Track Green (3.51:1), and Ballast Grey (3.07:1) fail 4.5:1 on Map Paper.",
+      "Don't give a line colour a second meaning. The interaction role of Network Blue is the only exception.",
+      "Don't set anything except repository names in Overpass Mono.",
+      "Don't put content in cards, panels, or boxes. Don't add gradients or drop shadows to page elements.",
+      "Don't bend a line more than 45° at one corner, and don't draw free curves.",
+      "Don't invert the ground to a dark theme. The system is light only (`color-scheme: light`)."
+    ]
+  }
+}

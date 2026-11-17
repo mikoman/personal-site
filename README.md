@@ -1,173 +1,64 @@
-# mikomanko.io - Personal Developer Website
+# mikomanko.io
 
-A clean, modern, dark-mode-enabled personal website built with Hugo. This site showcases professional experience, skills, and provides a platform for publishing technical and philosophical blog content.
+The personal site of Miko Manko, a .NET software engineer in Edinburgh.
 
-## Features
+The site is one static page with no build step. The career is drawn as a transit network. Each employer is a station on the main line, and each public GitHub project branches off it. The hero map is a 3D scene made with [Three.js](https://threejs.org/).
 
-- **Dark Mode Design**: Sleek, minimalist dark theme with excellent readability
-- **Responsive Layout**: Optimized for desktop and mobile devices
-- **Blog System**: Markdown-based blog posts with tagging support
-- **RSS Feed**: Automatic RSS feed generation for blog content
-- **Fast Performance**: Static site generation with Hugo for optimal speed
-- **SEO Optimized**: Built-in sitemap and meta tags
+## Structure
 
-## Technology Stack
-
-- **Static Site Generator**: Hugo (Go-based)
-- **Styling**: Custom CSS with Inter font
-- **Content**: Markdown with front matter
-- **Deployment**: Ready for Hostinger hosting
-
-## Project Structure
-
-```
-mikomanko_site/
-├── content/           # Site content in Markdown
-│   ├── _index.md     # Homepage content
-│   ├── about/        # About page
-│   ├── blog/         # Blog posts
-│   ├── contact/      # Contact page
-│   ├── projects/     # Projects showcase
-│   └── skills/       # Skills and expertise
-├── layouts/          # Hugo templates
-│   ├── _default/     # Default templates
-│   └── index.html    # Homepage template
-├── static/           # Static assets
-│   ├── css/          # Stylesheets
-│   └── favicon.ico   # Site favicon
-├── config.toml       # Hugo configuration
-└── public/           # Generated site (after build)
+```text
+site/
+├── index.html            # All page content
+├── 404.html              # Page-not-found screen
+├── favicon.svg           # The "M" mark, drawn as stations on a line
+└── assets/
+    ├── css/site.css      # Tokens, layout, and components
+    └── js/
+        ├── main.js       # Masthead, scroll-drawn rail, active nav, key events
+        └── network.js    # 3D transit map in the hero
+netlify.toml              # Publishes site/ with no build command
+PRODUCT.md                # Audience, purpose, and content rules
+DESIGN.md                 # Visual system: colours, type, components, motion
 ```
 
-## Getting Started
+## Run it locally
 
-### Prerequisites
+Serve the `site` folder with any static server:
 
-- [Hugo Extended](https://gohugo.io/installation/) (version 0.80.0 or later)
+```bash
+python3 -m http.server 8000 --directory site
+```
 
-### Local Development
+Then open <http://localhost:8000>. Use a server and not `file://`, because the page loads ES modules.
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd mikomanko_site
-   ```
+## Edit the content
 
-2. **Start the development server**
-   ```bash
-   hugo server
-   ```
-   The site will be available at `http://localhost:1313`
+All text is in `site/index.html`.
 
-3. **Build for production**
-   ```bash
-   hugo --minify
-   ```
-   The generated site will be in the `public/` directory
+- **Experience:** add or edit an `<li class="stop">` in the `#experience` section. Each "Change for" item takes a line colour through `style="--line: var(--l-net)"`.
+- **Projects:** copy an `<li class="branch">` in the `#projects` section. Set its `--line` colour and its GitHub link.
+- **Skills:** edit the `<ul class="line-stops">` lists in the `#skills` section.
+- **Hero map:** stations and line shapes are in the `LINES` and `STATIONS` arrays at the top of `site/assets/js/network.js`. Each station needs a matching `<a class="map-label" data-station="...">` in `index.html`. The SVG inside `.hero-map` is the flat fallback for browsers without WebGL. Update it when you change the map.
 
-## Content Management
+Line colours:
 
-### Adding Blog Posts
+| Token | Use |
+|---|---|
+| `--l-main` | Career (the main line) |
+| `--l-net` | .NET and mobile |
+| `--l-ai` | AI and agents |
+| `--l-web` | Web and scripting |
+| `--l-tools` | Tools and delivery |
+| `--l-data` | Data (skills only, not on the hero map) |
 
-1. Create a new Markdown file in `content/blog/`
-2. Use the following front matter structure:
-   ```yaml
-   ---
-   title: "Your Post Title"
-   date: 2025-01-15
-   description: "Brief description of the post"
-   tags: ["tag1", "tag2"]
-   ---
-   ```
-3. Write your content in Markdown below the front matter
+A branch line meets the main line at the job where that field was used. If you add a project or a job, keep that rule true.
 
-### Updating Site Information
+## Deploy
 
-- **Contact Information**: Edit `content/contact/_index.md` and `config.toml`
-- **Projects**: Update `content/projects/_index.md`
-- **Skills**: Modify `content/skills/_index.md`
-- **About**: Edit `content/about/_index.md`
+Netlify reads `netlify.toml`. It publishes `site/` as it is, with no build step. A push to `main` starts a deploy.
 
-## Customization
+## Behaviour without WebGL or JavaScript
 
-### Styling
-
-The site uses custom CSS located in `static/css/style.css`. Key design elements:
-
-- **Color Scheme**: Dark theme with `#121212` background and `#80cbc4` accents
-- **Typography**: Inter font family for modern, clean appearance
-- **Layout**: Responsive grid system with max-width container
-
-### Configuration
-
-Edit `config.toml` to modify:
-- Site title and description
-- Base URL for deployment
-- RSS feed settings
-- Menu structure
-
-## Deployment
-
-### Hostinger Deployment
-
-1. **Build the site**
-   ```bash
-   hugo --minify
-   ```
-
-2. **Upload to Hostinger**
-   - Use Hostinger's File Manager or FTP
-   - Upload contents of the `public/` directory to your domain's root
-   - Ensure `index.html` is in the root directory
-
-3. **Domain Configuration**
-   - Point your domain (mikomanko.io) to the uploaded files
-   - Configure any necessary redirects
-
-### Alternative Deployment Options
-
-- **Netlify**: Connect your repository for automatic deployments
-- **Vercel**: Deploy with Git integration
-- **GitHub Pages**: Use GitHub Actions for automated builds
-
-## Content Guidelines
-
-### Blog Posts
-
-- Write in clear, accessible language
-- Include code examples where relevant
-- Use proper Markdown formatting
-- Tag posts appropriately for categorization
-
-### Projects
-
-- Focus on technical achievements and impact
-- Include relevant technologies and frameworks
-- Highlight problem-solving approaches
-
-## Maintenance
-
-### Regular Tasks
-
-- Update contact information as needed
-- Add new blog posts regularly
-- Review and update project descriptions
-- Monitor site performance and analytics
-
-### Security
-
-- Keep Hugo updated to the latest version
-- Regularly review and update dependencies
-- Monitor for any security advisories
-
-## License
-
-This project is for personal use. Feel free to use the structure and styling as inspiration for your own site.
-
-## Contact
-
-For questions about this site or collaboration opportunities, see the [Contact](/contact/) page.
-
----
-
-*Built with Hugo • Styled with custom CSS • Deployed on Hostinger* 
+- Without WebGL, the hero shows a flat SVG version of the map.
+- Without JavaScript, all content stays readable, and the rail shows at full length.
+- With `prefers-reduced-motion`, the map does not animate and the trains do not run.
