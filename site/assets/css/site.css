@@ -595,59 +595,35 @@ a {
   line-height: 1.55;
 }
 
-/* A work area: one group of facts, marked with the colour of its field. */
-.area {
+/* Work items: what I built, each led by a bar in the colour of its field. */
+.work {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 40px;
   margin-top: 40px;
 }
 
-.area-name {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.work-name {
   font-size: 1.0625rem;
   font-weight: 900;
   line-height: 1.3;
   letter-spacing: -0.01em;
 }
 
-.area-name::before {
+.work-name::before {
   content: "";
-  flex: none;
+  display: block;
   width: 28px;
   height: 6px;
+  margin-bottom: 14px;
   background: var(--line);
   border-radius: 6px;
 }
 
-.area .facts {
-  margin-top: 16px;
-}
-
-.facts {
-  display: grid;
-  gap: 12px;
-  max-width: 62ch;
+.work p {
+  margin-top: 8px;
+  color: var(--ink-2);
   overflow-wrap: anywhere;
-}
-
-.facts strong {
-  font-weight: 800;
-}
-
-.facts li {
-  position: relative;
-  padding-left: 26px;
-}
-
-.facts li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.78em;
-  width: 12px;
-  height: 3px;
-  background: var(--ink);
-  border-radius: 3px;
 }
 
 /* Stack and patterns at the end of a stop */
@@ -1171,7 +1147,9 @@ a {
     gap: 8px;
   }
 
-  .area {
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
     margin-top: 32px;
   }
 

@@ -35,9 +35,9 @@ Then open <http://localhost:8000>. Use a server and not `file://`, because the p
 
 All text is in `site/index.html`.
 
-- **Experience:** add or edit an `<li class="stop">` in the `#experience` section. A stop has a summary (`.stop-summary`), work areas (`<section class="area">`), and a stack block (`<dl class="stack">`).
-  - Give each work area the colour of its field through `style="--line: var(--l-net)"`.
-  - Start each fact with a short lead-in in `<strong>` that names the system or the pattern.
+- **Experience:** add or edit an `<li class="stop">` in the `#experience` section. A stop has a summary (`.stop-summary`), work items (`<ul class="work">`), and a stack block (`<dl class="stack">`).
+  - Give each work item the colour of its field through `style="--line: var(--l-net)"`.
+  - Keep each work item to a short name and one or two sentences about what you built.
   - Give each item in the "Stack" row a field colour. Items in the "Patterns" row (`.chips.is-patterns`) take no colour.
 - **Projects:** copy an `<li class="branch">` in the `#projects` section. Set its `--line` colour and its GitHub link.
 - **Skills:** edit the `<ul class="line-stops">` lists in the `#skills` section.

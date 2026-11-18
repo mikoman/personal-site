@@ -142,7 +142,7 @@ Density is low. Large gaps between sections let the rail run long. The page is f
 A cool paper ground, near-black ink, and five field colours that each name one kind of work.
 
 ### Primary
-- **Line Ink** (#121212, `ink`): All primary text, every heading, the primary button fill, station rings, the filled rail, the fact dashes, and the pattern discs. It gives 17:1 on Map Paper.
+- **Line Ink** (#121212, `ink`): All primary text, every heading, the primary button fill, station rings, the filled rail, and the pattern discs. It gives 17:1 on Map Paper.
 - **Career Line** (#121212, `l-main`): The main line in the hero map, the "Career" key, and the Architecture & patterns skill line. It has the same value as Line Ink. It is a separate token because the map reads it as a line colour. Patterns are not a field. They run along the main line through every job, so they take its colour.
 
 ### Secondary
@@ -184,10 +184,10 @@ A cool paper ground, near-black ink, and five field colours that each name one k
 - **Title** (900, clamp(1.5rem, 2.3vw, 2rem), line-height 1.15, -0.02em): Employer names at each stop. The job title under the name is 800 at 1.125rem, -0.01em.
 - **Repo** (Overpass Mono 600, clamp(1.375rem, 2.4vw, 1.875rem), line-height 1.5, -0.02em): Repository names on project branches. Nothing else.
 - **Lead** (400, 1.1875rem, line-height 1.6): Section leads and the 404 message, in Graphite, 52ch at most. The summary that opens each stop uses the same size in Line Ink, with line-height 1.55 and 60ch at most.
-- **Body** (400, 1.0625rem, line-height 1.6, `kern` and `liga` on): Facts, descriptions, and the hero intro. Running text stays between 44ch and 64ch.
+- **Body** (400, 1.0625rem, line-height 1.6, `kern` and `liga` on): Work-item and project descriptions in Graphite, and the hero intro. Running text stays between 44ch and 64ch.
 - **Label** (700, 0.875rem): Line keys, stack and pattern names, stop metadata, and project metadata with tabular figures. The footer and the hero hint use the same size at 500.
 
-Other fixed sizes: the hero tagline is 1.125rem at 800. Nav links are 0.9375rem at 700. Skill line names and work-area names are 1.0625rem at 900. A short lead-in at the start of a fact is 800. The quote is clamp(1.375rem, 2.6vw, 1.875rem) at 700 with balanced wrap.
+Other fixed sizes: the hero tagline is 1.125rem at 800. Nav links are 0.9375rem at 700. Skill line names and work-item names are 1.0625rem at 900. The quote is clamp(1.375rem, 2.6vw, 1.875rem) at 700 with balanced wrap.
 
 ### Named Rules
 **The Heavy Sign Rule.** Every name and heading uses Overpass 900 with negative tracking, from -0.02em to -0.035em. Size and weight make the hierarchy, not a second face.
@@ -203,7 +203,7 @@ The page is one column of sections on a vertical rail. The network container sit
 Sections are clamp(7rem, 14vw, 11rem) apart, and the same gap sits above the first section. A section head is 760px wide at most, with clamp(3rem, 6vw, 5rem) below it.
 
 - **Hero:** one full viewport (100svh). The copy anchors to the bottom left at the gutter, 500px wide at most, clamp(32px, 8vh, 88px) above the bottom edge. On wide screens (aspect 1.05 or more) the map fits into the space right of the copy. On narrow screens the map runs edge to edge near the top, and the copy sits below it. The hint sits at the bottom right, only above 860px and only with WebGL.
-- **Experience:** each stop is a two-column grid, 5fr for the name and 7fr for the body, with a 24px by clamp(32px, 5vw, 80px) gap. Stops are clamp(4rem, 8vw, 6.5rem) apart. Above 860px the name column is sticky, 104px from the top. At 860px and below the columns stack. The body has three parts: a summary, two to four work areas 40px apart, and a stack block 44px below them. A 1px Unbuilt Track rule and 24px of space sit on top of the stack block.
+- **Experience:** each stop is a two-column grid, 5fr for the name and 7fr for the body, with a 24px by clamp(32px, 5vw, 80px) gap. Stops are clamp(4rem, 8vw, 6.5rem) apart. Above 860px the name column is sticky, 104px from the top. At 860px and below the columns stack. The body has three parts: a summary, a grid of two to six work items, and a stack block 44px below them. The work grid has two columns with a 36px by 40px gap, 40px below the summary. At 640px and below it has one column with a 28px gap. A 1px Unbuilt Track rule and 24px of space sit on top of the stack block.
 - **Projects:** one column. Each branch is 820px wide at most. Branches are clamp(3rem, 6vw, 4.5rem) apart.
 - **Skills:** six parallel lines in three equal columns with a 56px by 32px gap. Two columns at 860px and below. One column at 640px and below.
 - **Footer:** a 1px Unbuilt Track rule on top, with content aligned to the content column.
@@ -229,7 +229,7 @@ The page is flat. No element has a drop shadow, a card, or a gradient. Two shado
 
 The form language is transit-map geometry: strokes, discs, and bars with round ends. Lines run horizontal, vertical, or diagonal. A corner gets a small round join (`stroke-linejoin: round` in SVG, a 0.3-unit fillet in 3D).
 
-Bars have fully round ends. The rail is 8px with an 8px radius. Key and work-area swatches are 28×6px, stack swatches are 14×5px, fact dashes are 12×3px, and the nav underline is 3px. The terminus bar is 56×14px (36×10px on mobile, 72×14px on the 404 page).
+Bars have fully round ends. The rail is 8px with an 8px radius. Key and work-item bars are 28×6px, stack swatches are 14×5px, and the nav underline is 3px. The terminus bar is 56×14px (36×10px on mobile, 72×14px on the 404 page).
 
 Stations are white discs with a thick ink ring of about a quarter of the diameter. Stops use 24px with a 6px ring. Section titles use 36px with an 8px ring. Project branch points use 22px with a 6px ring. Skill stops use 20px with a 4px ring, scaled to 0.75. Pattern discs use 11px with a 3px ring. Controls are full pills (999px). The focus ring has a 2px radius. The favicon is the only tile: a 40px Map Paper square with a 9px radius behind the M mark.
 
@@ -265,8 +265,8 @@ The spine of the page.
 - The rail is Unbuilt Track at rest. As the reader scrolls, Line Ink fills it from the top to a point 60% down the viewport.
 - Stations stay Unreached Grey until the ink reaches them. Then they turn ink in 0.4s.
 - Section titles sit on interchange stations. Contact sits on the terminus bar, where the rail ends.
-- Facts in a stop use 12×3px ink dashes as bullets. Each fact starts with a short lead-in in 800 that names the system or the pattern.
-- Facts sit in work areas. A 28×6px swatch in the field colour leads each area name, so each group of facts ties to one line of the map.
+- Each stop lists its work as items: a 28×6px bar in the field colour, a name, and one or two plain sentences in Graphite. The bar ties each item to one line of the map.
+- Work items say what was built and with which stack. They leave out implementation detail, such as class names and library internals.
 
 ### Project Branch (signature)
 A repository leaves the rail on its own line.
