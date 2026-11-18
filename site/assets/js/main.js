@@ -11,6 +11,49 @@ if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
 
+// Theme toggle. The system setting applies until the reader picks a theme.
+const themeToggle = document.querySelector("[data-theme-toggle]");
+const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+const themeColors = document.querySelectorAll('meta[name="theme-color"]');
+
+function currentTheme() {
+  return root.dataset.theme || (systemDark.matches ? "dark" : "light");
+}
+
+function syncTheme() {
+  const dark = currentTheme() === "dark";
+
+  if (themeToggle) {
+    themeToggle.setAttribute("aria-pressed", String(dark));
+  }
+
+  // With a saved theme, the browser bar follows it and not the system setting.
+  if (root.dataset.theme) {
+    themeColors.forEach((meta) => {
+      meta.setAttribute("content", dark ? "#121311" : "#F4F4F1");
+    });
+  }
+}
+
+if (themeToggle) {
+  themeToggle.hidden = false;
+  themeToggle.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+
+    try {
+      localStorage.setItem("theme", next);
+    } catch (error) {
+      // Storage is not available. The theme still applies until the page reloads.
+    }
+
+    syncTheme();
+  });
+}
+
+systemDark.addEventListener("change", syncTheme);
+syncTheme();
+
 // The rail leaves the bottom edge of the hero and runs to the terminus bar.
 let railTop = 0;
 let railHeight = 0;

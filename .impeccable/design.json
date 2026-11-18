@@ -36,22 +36,6 @@
           "#EFEFEA"
         ]
       },
-      "white": {
-        "role": "neutral",
-        "displayName": "Station White",
-        "canonical": "#FFFFFF",
-        "oklch": "oklch(100.0% 0.000 89.9)",
-        "tonalRamp": [
-          "#0B0B0B",
-          "#252525",
-          "#424242",
-          "#616161",
-          "#828282",
-          "#A5A5A5",
-          "#C9C9C9",
-          "#EEEEEE"
-        ]
-      },
       "ink": {
         "role": "primary",
         "displayName": "Line Ink",
@@ -226,6 +210,22 @@
           "#A5A69E",
           "#CACAC2",
           "#EFEFE7"
+        ]
+      },
+      "disc": {
+        "role": "neutral",
+        "displayName": "Station Disc",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
         ]
       }
     },
@@ -530,7 +530,7 @@
       "Don't set anything except repository names in Overpass Mono.",
       "Don't put content in cards, panels, or boxes. Don't add gradients or drop shadows to page elements.",
       "Don't bend a line more than 45° at one corner, and don't draw free curves.",
-      "Don't invert the ground to a dark theme. The system is light only (`color-scheme: light`)."
+      "Don't hard-code a colour. Use a token, so the dark theme can change it. The 3D map reads its colours from the same tokens."
     ]
   }
 }

@@ -4,7 +4,7 @@ description: "Branch Line: one career drawn as a transit network on cool paper."
 colors:
   paper: "#F4F4F1"
   paper-2: "#EAEAE5"
-  white: "#FFFFFF"
+  disc: "#FFFFFF"
   ink: "#121212"
   ink-2: "#44443F"
   ink-3: "#66665F"
@@ -100,11 +100,11 @@ components:
   legend-key-active:
     textColor: "{colors.ink}"
   station:
-    backgroundColor: "{colors.white}"
+    backgroundColor: "{colors.disc}"
     rounded: "{rounded.disc}"
     size: "24px"
   station-interchange:
-    backgroundColor: "{colors.white}"
+    backgroundColor: "{colors.disc}"
     rounded: "{rounded.disc}"
     size: "36px"
   terminus:
@@ -127,7 +127,7 @@ The site draws one career as a transit network. A near-black main line carries t
 
 Everything on the page is a line, a disc, or a bar with round ends. Lines turn only at 45°. One rail runs the full height of the page, from the bottom of the hero to the Contact terminus, and scroll draws it in ink. Names are heavy Overpass, a face from highway signage, so headings read like platform signs. Text stays in ink tones. Colour belongs to the lines.
 
-Density is low. Large gaps between sections let the rail run long. The page is flat paper, and it is light only. Depth appears in one place: the hero map, a 3D model of the network. There, attention makes depth. Focus lifts one line and fades the others.
+Density is low. Large gaps between sections let the rail run long. The page is flat paper, by day or by night: a light theme and a dark theme share one set of tokens. Depth appears in one place: the hero map, a 3D model of the network. There, attention makes depth. Focus lifts one line and fades the others.
 
 **Key Characteristics:**
 - Cool paper ground, near-black ink, and five field colours used as graphics only.
@@ -157,11 +157,22 @@ A cool paper ground, near-black ink, and five field colours that each name one k
 ### Neutral
 - **Map Paper** (#F4F4F1, `paper`): The page ground, the scrolled masthead fill, button text, the halo behind map labels, the `theme-color`, and the favicon tile.
 - **Shaded Paper** (#EAEAE5, `paper-2`): The scrollbar track only.
-- **Station White** (#FFFFFF, `white`): Station disc fill, wordmark discs, and text on the selection highlight.
+- **Station Disc** (#FFFFFF, `disc`): Station disc fill, wordmark discs, pattern discs, and the disc cores and trains in the hero map.
+- **On Accent** (#FFFFFF, `on-accent`): Text on the Network Blue selection highlight.
 - **Graphite** (#44443F, `ink-2`): Second-level text: the hero intro, section leads, stop and project descriptions, and line keys at rest. It gives 8.89:1.
 - **Pencil** (#66665F, `ink-3`): Third-level text: project metadata, stop metadata, the "Stack" and "Patterns" labels, the hero hint, the quote caption, and the footer. It gives 5.25:1.
 - **Unbuilt Track** (#D9D9D2, `rule`): The rail before scroll fills it, the text-link underline at rest, the footer top rule, the rule above each stop's stack, and the scrolled masthead hairline.
 - **Unreached Grey** (#BDBDB5, `rule-strong`): Station rings and the terminus bar before the scroll-drawn rail reaches them.
+
+### Dark Theme
+The dark theme swaps the token values and keeps every rule. It follows `prefers-color-scheme` until the reader picks a theme with the masthead toggle. The choice is saved in `localStorage` and set as `data-theme` on the root element before the first paint.
+
+- **Night Paper** (#121311, `paper`, also `disc` and `on-accent`): the ground, the station disc fill, and text on the selection highlight. Stations read as dark cores in light rings.
+- **Night Ink** (#ECECE6, `ink` and `l-main`): text and the career line. It gives 15.7:1 on Night Paper.
+- **Graphite** #B9B9B1 (9.4:1) and **Pencil** #8F8F87 (5.7:1) for second- and third-level text.
+- **Unbuilt Track** #2B2C28 and **Unreached Grey** #4A4B44 for the rail and unreached stations. **Shaded Paper** is #1C1D1A.
+- Brighter lines: Network Blue #6D96FF (6.6:1), Signal Red #FF6E52 (6.8:1), Track Green #2FC489 (8.3:1), Depot Violet #A887FF (6.7:1), Ballast Grey #85857E (5.0:1).
+- The hero map reads its colours from the tokens and recolours when the theme changes. The ground shadow uses `--map-shadow`: 0.13 by day, 0.5 by night.
 
 ### Named Rules
 **The One Field Rule.** Each line colour names one field of work. That name holds in every place: map, key, branch, swatch, and skill line. A branch meets the career line only at a job that used that field.
@@ -291,6 +302,12 @@ The whole career in one picture, in 3D.
 - **Focus:** a key or a label lifts its line, as The Depth Through Focus Rule sets.
 - **Fallback:** without WebGL2, a flat SVG of the same map shows, and the labels and the hint stay hidden.
 
+### Theme Toggle
+A station disc, half filled, at the right end of the masthead.
+- A 36px round button (32px at 420px and below) with a 20px icon in Line Ink. Hover turns it Network Blue.
+- `aria-pressed` is true in the dark theme. The icon turns 180° between themes.
+- Without JavaScript the toggle stays hidden, and the system setting applies.
+
 ### Terminus
 The end of the line is the contact.
 - The Contact title sits on the terminus bar, where the rail ends. The email address is the largest link on the page: Overpass 900, clamp(2rem, 6.4vw, 5.25rem), -0.035em, with a 0.08em Network Blue underline. Hover turns the text Network Blue.
@@ -316,4 +333,4 @@ The system has no cards and no form inputs.
 - **Don't** set anything except repository names in Overpass Mono.
 - **Don't** put content in cards, panels, or boxes. Don't add gradients or drop shadows to page elements.
 - **Don't** bend a line more than 45° at one corner, and don't draw free curves.
-- **Don't** invert the ground to a dark theme. The system is light only (`color-scheme: light`).
+- **Don't** hard-code a colour. Use a token, so the dark theme can change it. The 3D map reads its colours from the same tokens.

@@ -3,7 +3,8 @@
 :root {
   --paper: #F4F4F1;
   --paper-2: #EAEAE5;
-  --white: #FFFFFF;
+  --disc: #FFFFFF;
+  --on-accent: #FFFFFF;
   --ink: #121212;
   --ink-2: #44443F;
   --ink-3: #66665F;
@@ -34,7 +35,60 @@
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
+  /* Opacity of the ground shadow under the 3D map. */
+  --map-shadow: 0.13;
+
   color-scheme: light;
+}
+
+/* Dark theme: night paper, light ink, and brighter lines. It follows the system setting
+   unless the reader picks a theme with the toggle (data-theme on the root element). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121311;
+    --paper-2: #1C1D1A;
+    --disc: #121311;
+    --on-accent: #121311;
+    --ink: #ECECE6;
+    --ink-2: #B9B9B1;
+    --ink-3: #8F8F87;
+    --rule: #2B2C28;
+    --rule-strong: #4A4B44;
+
+    --l-main: #ECECE6;
+    --l-net: #6D96FF;
+    --l-ai: #FF6E52;
+    --l-web: #2FC489;
+    --l-tools: #A887FF;
+    --l-data: #85857E;
+
+    --map-shadow: 0.5;
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #121311;
+  --paper-2: #1C1D1A;
+  --disc: #121311;
+  --on-accent: #121311;
+  --ink: #ECECE6;
+  --ink-2: #B9B9B1;
+  --ink-3: #8F8F87;
+  --rule: #2B2C28;
+  --rule-strong: #4A4B44;
+
+  --l-main: #ECECE6;
+  --l-net: #6D96FF;
+  --l-ai: #FF6E52;
+  --l-web: #2FC489;
+  --l-tools: #A887FF;
+  --l-data: #85857E;
+
+  --map-shadow: 0.5;
+
+  color-scheme: dark;
 }
 
 *,
@@ -67,7 +121,7 @@ body {
 
 ::selection {
   background: var(--l-net);
-  color: var(--white);
+  color: var(--on-accent);
 }
 
 ::-webkit-scrollbar {
@@ -202,7 +256,7 @@ a {
 .wordmark-mark {
   width: 34px;
   height: 29px;
-  fill: var(--white);
+  fill: var(--disc);
   stroke: var(--ink);
   stroke-width: 2.6;
   overflow: visible;
@@ -218,6 +272,42 @@ a {
 .nav {
   display: flex;
   gap: clamp(14px, 2.4vw, 32px);
+  margin-left: auto;
+}
+
+/* Theme toggle: a station disc, half filled. */
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin-right: -8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.theme-toggle[hidden] {
+  display: none;
+}
+
+.theme-toggle:hover {
+  color: var(--l-net);
+}
+
+.theme-toggle svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.35s var(--ease-out);
+}
+
+.theme-toggle[aria-pressed="true"] svg {
+  transform: rotate(180deg);
 }
 
 .nav a {
@@ -503,7 +593,7 @@ a {
   width: 24px;
   height: 24px;
   margin-left: -12px;
-  background: var(--white);
+  background: var(--disc);
   border: 6px solid var(--ink);
   border-radius: 50%;
   z-index: 1;
@@ -688,7 +778,7 @@ a {
 .chips.is-patterns li::before {
   width: 11px;
   height: 11px;
-  background: var(--white);
+  background: var(--disc);
   border: 3px solid var(--l-main);
   border-radius: 50%;
 }
@@ -735,7 +825,7 @@ a {
   width: 22px;
   height: 22px;
   margin-left: -11px;
-  background: var(--white);
+  background: var(--disc);
   border: 6px solid var(--ink);
   border-radius: 50%;
   z-index: 1;
@@ -899,7 +989,7 @@ a {
   top: 0.1em;
   width: 20px;
   height: 20px;
-  background: var(--white);
+  background: var(--disc);
   border: 4px solid var(--ink);
   border-radius: 50%;
   transform: scale(0.75);
@@ -1163,6 +1253,27 @@ a {
 
   .contact-links {
     gap: 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .masthead {
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .nav {
+    gap: 12px;
+  }
+
+  .nav a {
+    font-size: 0.8125rem;
+  }
+
+  .theme-toggle {
+    width: 32px;
+    height: 32px;
+    margin-right: -6px;
   }
 }
 

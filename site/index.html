@@ -6,8 +6,9 @@
   <title>Miko Manko · .NET software engineer in Edinburgh</title>
   <meta name="description" content="Miko Manko is a .NET software engineer in Edinburgh, Scotland, with fourteen years of full-stack work: .NET MAUI apps, ASP.NET Core APIs on Azure, and AI features. Experience, open-source projects, skills, and contact.">
   <link rel="canonical" href="https://mikomanko.io/">
-  <meta name="theme-color" content="#F4F4F1">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F4F4F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mikomanko.io/">
@@ -20,14 +21,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass+Mono:wght@600&family=Overpass:wght@400;500;700;800;900&display=swap">
-  <link rel="stylesheet" href="/assets/css/site.css?v=4">
+  <script>
+    // Apply a saved theme before the first paint. Without one, the system setting applies.
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
+      }
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=5">
 
   <script type="importmap">
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
   </script>
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
-  <script type="module" src="/assets/js/main.js?v=4"></script>
-  <script type="module" src="/assets/js/network.js?v=4"></script>
+  <script type="module" src="/assets/js/main.js?v=5"></script>
+  <script type="module" src="/assets/js/network.js?v=5"></script>
 
   <script type="application/ld+json">
     {
@@ -62,6 +72,12 @@
       <a href="#skills" data-nav>Skills</a>
       <a href="#contact" data-nav>Contact</a>
     </nav>
+    <button type="button" class="theme-toggle" aria-label="Dark theme" aria-pressed="false" data-theme-toggle hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="2.5" />
+        <path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor" />
+      </svg>
+    </button>
   </header>
 
   <section class="hero" id="top" data-hero>
@@ -74,7 +90,7 @@
           <polyline points="6,0 6,-2 9,-5 13,-5" stroke="var(--l-ai)" />
           <polyline points="-6,0 -6,2 -9,5 -13,5" stroke="var(--l-web)" />
         </g>
-        <g fill="#fff" stroke="var(--ink)" stroke-width="0.15">
+        <g fill="var(--disc)" stroke="var(--ink)" stroke-width="0.15">
           <circle cx="-12.5" cy="0" r="0.48" />
           <circle cx="-6" cy="0" r="0.48" />
           <circle cx="0" cy="0" r="0.48" />

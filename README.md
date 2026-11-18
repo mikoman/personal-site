@@ -56,6 +56,12 @@ Line colours:
 
 A branch line meets the main line at the job where that field was used. If you add a project or a job, keep that rule true.
 
+## Themes
+
+The site has a light theme and a dark theme. It follows the system setting until the reader picks a theme with the toggle in the header. The choice is saved in the browser.
+
+All colours are CSS tokens in `site/assets/css/site.css`. The dark values are in the `prefers-color-scheme: dark` block and in the `:root[data-theme="dark"]` block. Keep the two blocks the same. The 3D map reads the same tokens.
+
 ## Deploy
 
 Netlify reads `netlify.toml`. It publishes `site/` as it is, with no build step. A push to `main` starts a deploy.
@@ -65,3 +71,4 @@ Netlify reads `netlify.toml`. It publishes `site/` as it is, with no build step.
 - Without WebGL, the hero shows a flat SVG version of the map.
 - Without JavaScript, all content stays readable, and the rail shows at full length.
 - With `prefers-reduced-motion`, the map does not animate and the trains do not run.
+- Without JavaScript, the theme toggle is hidden and the system setting chooses the theme.

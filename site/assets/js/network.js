@@ -10,14 +10,21 @@ const labelLayer = document.querySelector("[data-map-labels]");
 const css = getComputedStyle(document.documentElement);
 const token = (name, fallback) => (css.getPropertyValue(name).trim() || fallback);
 
-const COLORS = {
-  main: token("--l-main", "#121212"),
-  net: token("--l-net", "#2457E6"),
-  ai: token("--l-ai", "#E0452B"),
-  web: token("--l-web", "#13945F"),
-  tools: token("--l-tools", "#7A4FD8"),
-  ink: token("--ink", "#121212"),
-};
+const COLORS = {};
+
+// Read the scene colours from the CSS tokens. The tokens change with the theme.
+function readColors() {
+  COLORS.main = token("--l-main", "#121212");
+  COLORS.net = token("--l-net", "#2457E6");
+  COLORS.ai = token("--l-ai", "#E0452B");
+  COLORS.web = token("--l-web", "#13945F");
+  COLORS.tools = token("--l-tools", "#7A4FD8");
+  COLORS.ink = token("--ink", "#121212");
+  COLORS.disc = token("--disc", "#FFFFFF");
+  COLORS.shadow = Number.parseFloat(token("--map-shadow", "0.13")) || 0.13;
+}
+
+readColors();
 
 const LINES = [
   { id: "main", points: [[-16, 0], [13, 0]], trains: 2, ends: [true, true], delay: 0 },
@@ -156,7 +163,7 @@ function start() {
 
   const ground = new THREE.Mesh(
     new THREE.PlaneGeometry(120, 120),
-    new THREE.ShadowMaterial({ color: 0x1a1a14, opacity: 0.13 })
+    new THREE.ShadowMaterial({ color: 0x1a1a14, opacity: COLORS.shadow })
   );
   ground.rotation.x = -Math.PI / 2;
   ground.receiveShadow = true;
@@ -203,10 +210,10 @@ function start() {
       transparent: true,
     });
     const inkMat = new THREE.MeshStandardMaterial({ color: COLORS.ink, roughness: 0.55, transparent: true });
-    const whiteMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35, transparent: true });
+    const whiteMat = new THREE.MeshStandardMaterial({ color: COLORS.disc, roughness: 0.35, transparent: true });
     const trainMat = new THREE.MeshStandardMaterial({
-      color: 0xffffff,
-      emissive: 0xffffff,
+      color: COLORS.disc,
+      emissive: COLORS.disc,
       emissiveIntensity: 0.35,
       roughness: 0.3,
       transparent: true,
@@ -619,6 +626,29 @@ function start() {
     renderer.render(scene, camera);
     placeLabels();
   }
+
+  // Recolour the scene when the theme changes: lines, ink pucks, disc cores, trains, and shadow.
+  function applyTheme() {
+    readColors();
+    ground.material.opacity = COLORS.shadow;
+
+    lines.forEach((line, id) => {
+      const [lineMat, inkMat, whiteMat, trainMat, trainOutlineMat] = line.materials;
+      lineMat.color.set(COLORS[id]);
+      lineMat.emissive.set(COLORS[id]);
+      inkMat.color.set(COLORS.ink);
+      whiteMat.color.set(COLORS.disc);
+      trainMat.color.set(COLORS.disc);
+      trainMat.emissive.set(COLORS.disc);
+      trainOutlineMat.color.set(COLORS.ink);
+    });
+  }
+
+  new MutationObserver(applyTheme).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-theme"],
+  });
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
 
   function setRunning(run) {
     if (run) {
