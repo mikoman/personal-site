@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miko Manko · .NET software engineer in Edinburgh</title>
-  <meta name="description" content="Miko Manko is a .NET software engineer in Edinburgh, Scotland, with fourteen years of full-stack work. Experience, open-source projects, skills, and contact.">
+  <meta name="description" content="Miko Manko is a .NET software engineer in Edinburgh, Scotland, with fourteen years of full-stack work: .NET MAUI apps, ASP.NET Core APIs on Azure, and AI features. Experience, open-source projects, skills, and contact.">
   <link rel="canonical" href="https://mikomanko.io/">
   <meta name="theme-color" content="#F4F4F1">
   <meta name="color-scheme" content="light">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mikomanko.io/">
   <meta property="og:title" content="Miko Manko · .NET software engineer in Edinburgh">
-  <meta property="og:description" content="Fourteen years of full-stack work, mostly in .NET. Experience, open-source projects, skills, and contact.">
+  <meta property="og:description" content="Fourteen years of full-stack work in .NET: cross-platform apps, APIs on Azure, and AI features. Experience, open-source projects, skills, and contact.">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -66,15 +66,16 @@
 
   <section class="hero" id="top" data-hero>
     <div class="hero-map" aria-hidden="true">
-      <svg class="map-flat" viewBox="-14 -6.5 28 13" preserveAspectRatio="xMidYMid meet" focusable="false">
+      <svg class="map-flat" viewBox="-17 -6.5 31 13" preserveAspectRatio="xMidYMid meet" focusable="false">
         <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.36">
-          <polyline points="-13,0 13,0" stroke="var(--l-main)" />
+          <polyline points="-16,0 13,0" stroke="var(--l-main)" />
           <polyline points="-6,0 -6,-2 -9,-5 -13,-5" stroke="var(--l-tools)" />
           <polyline points="-3,5 0,2 0,-3 2,-5 4,-5" stroke="var(--l-net)" />
           <polyline points="6,0 6,-2 9,-5 13,-5" stroke="var(--l-ai)" />
           <polyline points="-6,0 -6,2 -9,5 -13,5" stroke="var(--l-web)" />
         </g>
         <g fill="#fff" stroke="var(--ink)" stroke-width="0.15">
+          <circle cx="-12.5" cy="0" r="0.34" />
           <circle cx="-6" cy="0" r="0.48" />
           <circle cx="0" cy="0" r="0.48" />
           <circle cx="6" cy="0" r="0.48" />
@@ -90,6 +91,7 @@
     </div>
 
     <div class="map-labels" aria-hidden="true" data-map-labels>
+      <a class="map-label is-career is-north is-minor" href="#work-codetank" tabindex="-1" data-station="codetank" data-line="main">CodeTank</a>
       <a class="map-label is-career" href="#work-rockstar" tabindex="-1" data-station="rockstar" data-line="main">Rockstar Games</a>
       <a class="map-label is-career" href="#work-cv-wallet" tabindex="-1" data-station="cvwallet" data-line="main">CV Wallet</a>
       <a class="map-label is-career" href="#work-fanbase" tabindex="-1" data-station="fanbase" data-line="main">Fanbase</a>
@@ -104,7 +106,7 @@
     <div class="hero-copy">
       <h1 class="hero-name">Miko<br>Manko</h1>
       <p class="hero-tagline">.NET Developer • Curious Mind • Dot-Connector</p>
-      <p class="hero-intro">I build software in Edinburgh, Scotland. Fourteen years of full-stack work, from game-studio tools to ticketing platforms and AI agents.</p>
+      <p class="hero-intro">I build .NET systems end to end in Edinburgh, Scotland: cross-platform apps in .NET MAUI, ASP.NET Core APIs on Azure, and AI features. Fourteen years of full-stack work, from client web projects and game-studio tools to ticketing platforms.</p>
 
       <ul class="legend" aria-label="Map key">
         <li><button type="button" class="legend-item" data-line="main" style="--line: var(--l-main)">Career</button></li>
@@ -116,7 +118,7 @@
 
       <div class="hero-actions">
         <a class="button" href="#experience">See the work</a>
-        <a class="text-link" href="mailto:komanmi@proton.me">Email me</a>
+        <a class="text-link" href="mailto:miko@mikomanko.io">Email me</a>
       </div>
     </div>
 
@@ -129,7 +131,7 @@
     <section class="section" id="experience" aria-labelledby="experience-title">
       <header class="section-head">
         <h2 class="section-title" id="experience-title"><span class="station is-interchange" aria-hidden="true"></span>Experience</h2>
-        <p class="section-lead">One main line. Latest station first.</p>
+        <p class="section-lead">Four companies on one main line, latest first. Each stop lists what I built, the stack, and the patterns behind it.</p>
       </header>
 
       <ol class="stops">
@@ -137,26 +139,110 @@
           <span class="station" aria-hidden="true"></span>
           <div class="stop-head">
             <h3 class="stop-name">Fanbase</h3>
-            <p class="stop-desc">Ticketing platform</p>
+            <p class="stop-role">Senior Software Engineer</p>
+            <p class="stop-desc">Ticketing and fan-engagement platform for football clubs</p>
+            <p class="stop-meta">2024 – present</p>
           </div>
           <div class="stop-body">
-            <ul class="facts">
-              <li>Ported the Xamarin app to a .NET MAUI architecture.</li>
-              <li>Designed data models and APIs for high transaction volumes and a large, active user base.</li>
-              <li>Built ingestion and processing pipelines for millions of customer records, ticket sales, and event transactions.</li>
-              <li>Built reporting and analytics dashboards on real-time and historical data.</li>
-              <li>Added Redis caching to reduce API latency, and secure storage and authentication for sensitive data.</li>
-              <li>Used Semantic Kernel to make platform data available to LLMs and to end users.</li>
-            </ul>
-            <p class="change"><span class="change-label">Change for</span>
-              <span class="change-list">
-                <span style="--line: var(--l-net)">.NET MAUI</span>
-                <span style="--line: var(--l-net)">ASP.NET Core</span>
-                <span style="--line: var(--l-data)">Redis</span>
-                <span style="--line: var(--l-data)">SQL Server</span>
-                <span style="--line: var(--l-ai)">Semantic Kernel</span>
-              </span>
-            </p>
+            <p class="stop-summary">I am the main developer of the platform's two .NET MAUI apps: the ticket scanner and the native fan app. I also work on the ASP.NET Core API, the white-label web app, third-party integrations, and AI features. The platform runs on .NET 10 and Azure.</p>
+
+            <section class="area" style="--line: var(--l-net)" aria-label="Ticket scanner app">
+              <h4 class="area-name">Ticket scanner app</h4>
+              <ul class="facts">
+                <li><strong>Offline-first admission.</strong> Built the .NET 10 MAUI scanner for Android and iOS. It caches tickets in SQLite through EF Core and finds them by a SHA-256 token hash. Offline scans go into a queue and sync when the connection returns.</li>
+                <li><strong>MVVM and messaging.</strong> A Blazor Hybrid UI on CommunityToolkit.Mvvm view models. WeakReferenceMessenger carries in-app events between components.</li>
+                <li><strong>Resilient API access.</strong> Typed Refit clients with retry policies from Microsoft.Extensions.Http.Resilience, and a delegating handler that refreshes tokens.</li>
+                <li><strong>Pay at Gate.</strong> Card payments at the turnstile through Stripe Terminal and Teya terminals. Payment events arrive over SignalR, with automatic reconnect.</li>
+                <li><strong>Device security.</strong> Device linking by QR code and PIN. Ticket-holder names and emails are AES-encrypted, with the key in the platform's secure storage.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-net)" aria-label="Fan app, native and web">
+              <h4 class="area-name">Fan app, native and web</h4>
+              <ul class="facts">
+                <li><strong>Native host.</strong> Started the .NET MAUI fan app in 2024, with push through Azure Notification Hubs. Rebuilt it in 2026 on .NET 10 as a native host for the progressive web app.</li>
+                <li><strong>JavaScript-to-.NET bridge.</strong> Web pages call native features through a bridge with a dispatcher and an origin allowlist: Apple and Google Wallet passes, biometrics, geolocation, and deep links.</li>
+                <li><strong>White-label builds.</strong> Wrote a .NET 10 build tool that turns a club profile into app configuration, checks signing, and makes store screenshots. One codebase ships as a separate app for each club.</li>
+                <li><strong>White-label web app.</strong> Helped split the fan web app into shared Razor components, thin Blazor WebAssembly clients, and a backend-for-frontend library. One build serves many clubs through configuration, with a separate offline cache for each club site.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-data)" aria-label="API and data">
+              <h4 class="area-name">API and data</h4>
+              <ul class="facts">
+                <li><strong>Tenant isolation.</strong> EF Core global query filters limit every query to the current club, so each club sees only its own data.</li>
+                <li><strong>Authentication.</strong> Replaced Basic authentication with JWT bearer tokens, client-credential sign-in for service accounts, and role-based claims.</li>
+                <li><strong>Resilience and caching.</strong> A custom SQL Server execution strategy retries with exponential backoff. Redis serves as a cache-aside layer in front of the API.</li>
+                <li><strong>Club reporting.</strong> A SQL view and a history table store a daily snapshot of club growth. The Club Portal shows it in Plotly.Blazor charts, with an Excel export.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-web)" aria-label="Integrations">
+              <h4 class="area-name">Integrations</h4>
+              <ul class="facts">
+                <li><strong>Shopify.</strong> Main author of the Shopify integration: app install, HMAC-signed and GDPR webhooks, and idempotent order processing with short locks. It links each purchase to a fan account. A Storefront API shop runs inside the fan app.</li>
+                <li><strong>Card terminals.</strong> Teya payment status streams to the Club Portal through a SignalR hub. This replaced the old polling endpoints.</li>
+                <li><strong>Seating and access control.</strong> A Seats.io chart re-sync with category reconciliation. A Skidata access-control sync that runs in chunks.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-ai)" aria-label="AI features">
+              <h4 class="area-name">AI features</h4>
+              <ul class="facts">
+                <li><strong>Natural-language audiences.</strong> Clubs describe a fan audience in plain words. The model proposes a typed rule through IChatClient tool calls, and a validator and a fixed compiler turn the rule into parameterized SQL. The model never writes SQL. It runs on Azure OpenAI, Anthropic, or OpenRouter.</li>
+                <li><strong>Portal assistant.</strong> Built a proof-of-concept chat assistant for the Club Portal on Semantic Kernel. It streams replies and loads only the plugins that a question needs.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-tools)" aria-label="Testing and delivery">
+              <h4 class="area-name">Testing and delivery</h4>
+              <ul class="facts">
+                <li><strong>End-to-end tests.</strong> Built a Playwright regression suite in TypeScript, with page objects and an Azure DevOps pipeline.</li>
+                <li><strong>Unit tests and runtime.</strong> Unit tests with xUnit, Moq, and bUnit. Moved the Azure Functions to the .NET 8 isolated worker model.</li>
+              </ul>
+            </section>
+
+            <dl class="stack">
+              <div class="stack-row">
+                <dt>Stack</dt>
+                <dd>
+                  <ul class="chips">
+                    <li style="--line: var(--l-net)">.NET 10</li>
+                    <li style="--line: var(--l-net)">.NET MAUI</li>
+                    <li style="--line: var(--l-net)">Blazor</li>
+                    <li style="--line: var(--l-net)">ASP.NET Core</li>
+                    <li style="--line: var(--l-net)">EF Core</li>
+                    <li style="--line: var(--l-net)">SignalR</li>
+                    <li style="--line: var(--l-data)">Azure SQL</li>
+                    <li style="--line: var(--l-data)">SQLite</li>
+                    <li style="--line: var(--l-data)">Redis</li>
+                    <li style="--line: var(--l-ai)">Microsoft.Extensions.AI</li>
+                    <li style="--line: var(--l-ai)">Semantic Kernel</li>
+                    <li style="--line: var(--l-web)">Shopify</li>
+                    <li style="--line: var(--l-web)">Playwright</li>
+                    <li style="--line: var(--l-tools)">Azure Functions</li>
+                    <li style="--line: var(--l-tools)">Azure DevOps</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="stack-row">
+                <dt>Patterns</dt>
+                <dd>
+                  <ul class="chips is-patterns">
+                    <li>MVVM</li>
+                    <li>Offline-first sync</li>
+                    <li>Multi-tenancy</li>
+                    <li>White-label configuration</li>
+                    <li>Backend for frontend</li>
+                    <li>Cache-aside</li>
+                    <li>Retry with backoff</li>
+                    <li>Idempotent webhooks</li>
+                    <li>Pub/sub messaging</li>
+                    <li>Page objects</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
           </div>
         </li>
 
@@ -164,23 +250,57 @@
           <span class="station" aria-hidden="true"></span>
           <div class="stop-head">
             <h3 class="stop-name">CV Wallet</h3>
-            <p class="stop-desc">Digital credentials for candidates and recruiters</p>
+            <p class="stop-role">Senior Application Developer</p>
+            <p class="stop-desc">Digital credential service for candidates and recruiters</p>
           </div>
           <div class="stop-body">
-            <ul class="facts">
-              <li>Led the technical modernization, from client architecture to backend API.</li>
-              <li>Migrated the flagship mobile app from Xamarin to .NET MAUI as the only developer on it.</li>
-              <li>Built REST endpoints with CQRS and MediatR for authentication, profiles, CV creation, and data verification.</li>
-              <li>Integrated a third-party identity verification service across client, API, and partner systems.</li>
-            </ul>
-            <p class="change"><span class="change-label">Change for</span>
-              <span class="change-list">
-                <span style="--line: var(--l-net)">.NET MAUI</span>
-                <span style="--line: var(--l-net)">.NET Web API</span>
-                <span style="--line: var(--l-net)">CQRS &amp; MediatR</span>
-                <span style="--line: var(--l-tools)">AWS</span>
-              </span>
-            </p>
+            <p class="stop-summary">I led the technical modernization of the platform, from the mobile client architecture to the backend API. I did the mobile migration as the only developer on the app.</p>
+
+            <section class="area" style="--line: var(--l-net)" aria-label="Mobile app">
+              <h4 class="area-name">Mobile app</h4>
+              <ul class="facts">
+                <li><strong>Xamarin to .NET MAUI.</strong> Migrated the flagship mobile app from Xamarin to .NET MAUI, alone, and moved it to one cross-platform codebase.</li>
+                <li><strong>Platform code.</strong> Replaced deprecated Xamarin libraries and rewrote the platform-specific implementations for each target.</li>
+                <li><strong>User flows.</strong> Rewrote the user flows and the UI during the migration.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-net)" aria-label="Backend API">
+              <h4 class="area-name">Backend API</h4>
+              <ul class="facts">
+                <li><strong>CQRS with MediatR.</strong> Built the credential-verification and user-management logic on the .NET Web API. Each command and each query is a separate MediatR request with its own handler.</li>
+                <li><strong>REST endpoints.</strong> Built the endpoints for authentication, profile management, CV creation, and data verification. The same API serves the mobile app and external partners.</li>
+                <li><strong>Identity verification.</strong> Integrated a third-party identity-verification service across the app, the API, and partner systems, with a secure data flow between them.</li>
+              </ul>
+            </section>
+
+            <dl class="stack">
+              <div class="stack-row">
+                <dt>Stack</dt>
+                <dd>
+                  <ul class="chips">
+                    <li style="--line: var(--l-net)">C#</li>
+                    <li style="--line: var(--l-net)">.NET MAUI</li>
+                    <li style="--line: var(--l-net)">Xamarin</li>
+                    <li style="--line: var(--l-net)">ASP.NET Core Web API</li>
+                    <li style="--line: var(--l-net)">MediatR</li>
+                    <li style="--line: var(--l-net)">Entity Framework Core</li>
+                    <li style="--line: var(--l-tools)">AWS</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="stack-row">
+                <dt>Patterns</dt>
+                <dd>
+                  <ul class="chips is-patterns">
+                    <li>CQRS</li>
+                    <li>Mediator</li>
+                    <li>REST API design</li>
+                    <li>Platform migration</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
           </div>
         </li>
 
@@ -188,24 +308,110 @@
           <span class="station" aria-hidden="true"></span>
           <div class="stop-head">
             <h3 class="stop-name">Rockstar Games</h3>
-            <p class="stop-desc">Audio and dialogue tools developer</p>
+            <p class="stop-role">Audio Tools Developer</p>
+            <p class="stop-desc">Game studio: GTA V Online and Red Dead Redemption 2</p>
           </div>
           <div class="stop-body">
-            <ul class="facts">
-              <li>Built audio tools for the audio and dialogue teams on GTA V Online and Red Dead Redemption 2.</li>
-              <li>Built web apps that turn Excel, Word, and CSV data into standard SQL tables.</li>
-              <li>Built dashboards for task tracking, batch jobs, content pipelines, and asset validation.</li>
-              <li>Worked with audio, dialogue, QA, and production teams to shape each tool.</li>
-            </ul>
-            <p class="change"><span class="change-label">Change for</span>
-              <span class="change-list">
-                <span style="--line: var(--l-net)">C#</span>
-                <span style="--line: var(--l-net)">ASP.NET Core</span>
-                <span style="--line: var(--l-data)">SQL Server</span>
-                <span style="--line: var(--l-web)">JavaScript</span>
-                <span style="--line: var(--l-tools)">Automation frameworks</span>
-              </span>
-            </p>
+            <p class="stop-summary">I built internal tools, data imports, and pipeline dashboards for the audio and dialogue teams on two of the studio's largest titles.</p>
+
+            <section class="area" style="--line: var(--l-net)" aria-label="Audio and dialogue tools">
+              <h4 class="area-name">Audio and dialogue tools</h4>
+              <ul class="facts">
+                <li><strong>Asset tools.</strong> Built C# tools that the audio and dialogue teams used to manage assets and run their daily workflows.</li>
+                <li><strong>Document-to-SQL imports.</strong> Built ASP.NET Core web apps that parse Excel, Word, and CSV files, check the data, and write it to standard SQL Server tables. Every department then reads the same data.</li>
+                <li><strong>Work with users.</strong> Collected requirements from the audio, dialogue, QA, and production teams, and changed each tool in iterations with them.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-tools)" aria-label="Dashboards and pipeline monitoring">
+              <h4 class="area-name">Dashboards and pipeline monitoring</h4>
+              <ul class="facts">
+                <li><strong>Task tracking.</strong> Built web dashboards that show task completion in real time. They read from the internal task trackers and automation systems through web APIs.</li>
+                <li><strong>Pipeline status.</strong> Built automation dashboards for batch processes, content-pipeline jobs, and asset validation, so teams saw failures without manual checks.</li>
+                <li><strong>Maintainable tools.</strong> Kept the code documented and maintainable, with a focus on usability. Teams across the studio adopted the tools.</li>
+              </ul>
+            </section>
+
+            <dl class="stack">
+              <div class="stack-row">
+                <dt>Stack</dt>
+                <dd>
+                  <ul class="chips">
+                    <li style="--line: var(--l-net)">C#</li>
+                    <li style="--line: var(--l-net)">ASP.NET Core</li>
+                    <li style="--line: var(--l-net)">Web APIs</li>
+                    <li style="--line: var(--l-data)">SQL Server</li>
+                    <li style="--line: var(--l-web)">JavaScript</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="stack-row">
+                <dt>Patterns</dt>
+                <dd>
+                  <ul class="chips is-patterns">
+                    <li>ETL</li>
+                    <li>Data validation</li>
+                    <li>Pipeline monitoring</li>
+                    <li>Internal tooling</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </li>
+
+        <li class="stop" id="work-codetank">
+          <span class="station" aria-hidden="true"></span>
+          <div class="stop-head">
+            <h3 class="stop-name">CodeTank</h3>
+            <p class="stop-role">Junior Developer, then Developer</p>
+            <p class="stop-desc">Software company with projects for many clients</p>
+          </div>
+          <div class="stop-body">
+            <p class="stop-summary">My first job, and my start in .NET. I joined as a junior developer and grew into a developer, on web projects for many clients.</p>
+
+            <section class="area" style="--line: var(--l-net)" aria-label=".NET client projects">
+              <h4 class="area-name">.NET client projects</h4>
+              <ul class="facts">
+                <li><strong>ASP.NET MVC apps.</strong> Built enterprise web applications for clients on ASP.NET MVC and the .NET Framework.</li>
+                <li><strong>Reusable components.</strong> Built components that the team used again across client projects.</li>
+              </ul>
+            </section>
+
+            <section class="area" style="--line: var(--l-web)" aria-label="PHP and front end">
+              <h4 class="area-name">PHP and front end</h4>
+              <ul class="facts">
+                <li><strong>PHP projects.</strong> Built and maintained PHP sites on the web stacks of that time, next to the .NET work.</li>
+                <li><strong>Front end.</strong> Built the client-side pages in HTML, CSS, JavaScript, and jQuery.</li>
+              </ul>
+            </section>
+
+            <dl class="stack">
+              <div class="stack-row">
+                <dt>Stack</dt>
+                <dd>
+                  <ul class="chips">
+                    <li style="--line: var(--l-net)">C#</li>
+                    <li style="--line: var(--l-net)">.NET Framework</li>
+                    <li style="--line: var(--l-net)">ASP.NET MVC</li>
+                    <li style="--line: var(--l-web)">PHP</li>
+                    <li style="--line: var(--l-data)">MySQL</li>
+                    <li style="--line: var(--l-web)">JavaScript</li>
+                    <li style="--line: var(--l-web)">jQuery</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="stack-row">
+                <dt>Patterns</dt>
+                <dd>
+                  <ul class="chips is-patterns">
+                    <li>MVC</li>
+                    <li>Reusable components</li>
+                    <li>Server-side rendering</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
           </div>
         </li>
       </ol>
@@ -262,67 +468,79 @@
     <section class="section" id="skills" aria-labelledby="skills-title">
       <header class="section-head">
         <h2 class="section-title" id="skills-title"><span class="station is-interchange" aria-hidden="true"></span>Skills</h2>
-        <p class="section-lead">Fourteen years across the stack, from cloud infrastructure to the user interface.</p>
+        <p class="section-lead">Fourteen years across the stack. Each line is one field. The ink line holds the patterns that run through all of them.</p>
       </header>
 
       <div class="lines">
         <section class="line" style="--line: var(--l-net)" aria-labelledby="line-net">
           <h3 class="line-name" id="line-net">.NET &amp; mobile</h3>
           <ul class="line-stops">
-            <li>C#</li>
-            <li>ASP.NET Core</li>
-            <li>.NET MAUI</li>
-            <li>Xamarin</li>
-            <li>Blazor</li>
+            <li>C# and .NET 10</li>
+            <li>ASP.NET Core Web API</li>
+            <li>.NET MAUI and Xamarin</li>
+            <li>Blazor Server, WebAssembly, and Hybrid</li>
             <li>Entity Framework Core</li>
-            <li>CQRS &amp; MediatR</li>
+            <li>SignalR</li>
+            <li>Refit and HTTP resilience</li>
+          </ul>
+        </section>
+        <section class="line" style="--line: var(--l-main)" aria-labelledby="line-arch">
+          <h3 class="line-name" id="line-arch">Architecture &amp; patterns</h3>
+          <ul class="line-stops">
+            <li>Clean Architecture</li>
+            <li>CQRS and Mediator</li>
+            <li>MVVM</li>
+            <li>Offline-first sync</li>
+            <li>Multi-tenancy and white-label</li>
+            <li>Backend for frontend</li>
+            <li>REST and OpenAPI</li>
+            <li>Caching and retry policies</li>
           </ul>
         </section>
         <section class="line" style="--line: var(--l-ai)" aria-labelledby="line-ai">
           <h3 class="line-name" id="line-ai">AI &amp; agents</h3>
           <ul class="line-stops">
+            <li>Microsoft.Extensions.AI</li>
             <li>Semantic Kernel</li>
+            <li>Tool calling and structured output</li>
+            <li>RAG, embeddings, and vector search</li>
+            <li>Azure OpenAI, Anthropic, and OpenRouter</li>
+            <li>LM Studio and Ollama</li>
             <li>Agentic development</li>
-            <li>RAG</li>
-            <li>Embeddings &amp; vector search</li>
-            <li>ChromaDB</li>
-            <li>LM Studio &amp; Ollama</li>
-            <li>Prompt engineering</li>
-          </ul>
-        </section>
-        <section class="line" style="--line: var(--l-web)" aria-labelledby="line-web">
-          <h3 class="line-name" id="line-web">Web &amp; scripting</h3>
-          <ul class="line-stops">
-            <li>JavaScript</li>
-            <li>TypeScript</li>
-            <li>HTML &amp; CSS</li>
-            <li>Python</li>
-            <li>Flask</li>
-            <li>Bash</li>
-            <li>PowerShell</li>
           </ul>
         </section>
         <section class="line" style="--line: var(--l-data)" aria-labelledby="line-data">
           <h3 class="line-name" id="line-data">Data</h3>
           <ul class="line-stops">
-            <li>SQL Server</li>
-            <li>PostgreSQL</li>
-            <li>MySQL</li>
+            <li>SQL Server and Azure SQL</li>
+            <li>PostgreSQL and MySQL</li>
+            <li>SQLite</li>
             <li>Redis</li>
             <li>ETL pipelines</li>
-            <li>Reporting dashboards</li>
+            <li>Reporting and analytics</li>
+          </ul>
+        </section>
+        <section class="line" style="--line: var(--l-web)" aria-labelledby="line-web">
+          <h3 class="line-name" id="line-web">Web &amp; scripting</h3>
+          <ul class="line-stops">
+            <li>JavaScript and TypeScript</li>
+            <li>HTML and CSS</li>
+            <li>Progressive web apps</li>
+            <li>Playwright</li>
+            <li>Python and Flask</li>
+            <li>Bash and PowerShell</li>
           </ul>
         </section>
         <section class="line" style="--line: var(--l-tools)" aria-labelledby="line-tools">
           <h3 class="line-name" id="line-tools">Tools &amp; delivery</h3>
           <ul class="line-stops">
-            <li>Azure</li>
+            <li>Azure App Service and Functions</li>
+            <li>Application Insights</li>
             <li>AWS</li>
-            <li>Azure DevOps</li>
-            <li>GitHub Actions</li>
+            <li>Azure DevOps and GitHub Actions</li>
             <li>Docker</li>
-            <li>Git &amp; Perforce</li>
-            <li>OAuth2, OpenID &amp; JWT</li>
+            <li>Git and Perforce</li>
+            <li>OAuth2, OpenID Connect, and JWT</li>
           </ul>
         </section>
       </div>
@@ -334,7 +552,7 @@
         <p class="section-lead">End of the line. Write to me about code, systems, or philosophy.</p>
       </header>
 
-      <a class="contact-email" href="mailto:komanmi@proton.me">komanmi@proton.me</a>
+      <a class="contact-email" href="mailto:miko@mikomanko.io">miko@mikomanko.io</a>
 
       <ul class="contact-links">
         <li><a class="text-link" href="https://github.com/mikoman" rel="noopener">GitHub</a></li>

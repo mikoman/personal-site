@@ -18,11 +18,11 @@ Static HTML, CSS, and JavaScript with no build step (confirmed by the owner). 3D
 
 ## Product Purpose
 
-mikomanko.io is the personal site of Miko (Nikolaos) Manko, a .NET developer in Edinburgh, Scotland. It shows who he is, the work he did, the tools he builds in public, and how to contact him. Success: a recruiter understands his seniority and stack in one visit, and a developer finds and opens a GitHub project.
+mikomanko.io is the personal site of Miko (Nikolaos) Manko, a .NET developer in Edinburgh, Scotland. It shows who the owner is, the work the owner did, the tools the owner builds in public, and how to make contact. Success: a recruiter understands the owner's seniority and stack in one visit, and a developer finds and opens a GitHub project.
 
 ## Positioning
 
-A .NET developer with 14 years of full-stack work who connects systems thinking with philosophy. His career runs from game-studio tools (Rockstar Games: GTA V Online, Red Dead Redemption 2) to ticketing and credential platforms, and now to agentic AI tooling for .NET. Self-description: ".NET Developer • Curious Mind • Dot-Connector".
+A .NET developer with 14 years of full-stack work who connects systems thinking with philosophy. The career runs from client web projects in .NET and PHP (CodeTank, the first job) to game-studio tools (Rockstar Games: GTA V Online, Red Dead Redemption 2), then to credential and ticketing platforms (CV Wallet, Fanbase), and now to agentic AI tooling for .NET. Self-description: ".NET Developer • Curious Mind • Dot-Connector".
 
 ## Operating Context
 
@@ -46,9 +46,11 @@ A .NET developer with 14 years of full-stack work who connects systems thinking 
 ## Evidence on Hand
 
 - Work history text: old `content/projects/_index.md` (Fanbase, CV Wallet, Rockstar Games).
+- Job titles and the CodeTank history: given by the owner on 2026-11-18. Fanbase: Senior Software Engineer. CV Wallet: Senior Application Developer. Rockstar Games: Audio Tools Developer. CodeTank: first job, junior developer to developer, client projects in .NET and PHP.
+- Fanbase detail (2024 to now): the owner's commits in the Fanbase work repositories and the owner's Codex task notes. Name third-party products, not clients, people, or internal systems.
 - Skills list: `content/skills/Skills.md`.
 - Public repositories on github.com/mikoman: agentic-dotnet, HomeCatalogue, ResXTranlsator, ComfyRide, Homebrew-Manager, Macos-App-Index.
-- Contact: komanmi@proton.me, github.com/mikoman, linkedin.com/in/nikolaosmanko.
+- Contact: miko@mikomanko.io, github.com/mikoman, linkedin.com/in/nikolaosmanko.
 - Absent: portrait photo, testimonials, metrics, client logos. Do not invent them.
 
 ## Product Principles

@@ -35,7 +35,10 @@ Then open <http://localhost:8000>. Use a server and not `file://`, because the p
 
 All text is in `site/index.html`.
 
-- **Experience:** add or edit an `<li class="stop">` in the `#experience` section. Each "Change for" item takes a line colour through `style="--line: var(--l-net)"`.
+- **Experience:** add or edit an `<li class="stop">` in the `#experience` section. A stop has a summary (`.stop-summary`), work areas (`<section class="area">`), and a stack block (`<dl class="stack">`).
+  - Give each work area the colour of its field through `style="--line: var(--l-net)"`.
+  - Start each fact with a short lead-in in `<strong>` that names the system or the pattern.
+  - Give each item in the "Stack" row a field colour. Items in the "Patterns" row (`.chips.is-patterns`) take no colour.
 - **Projects:** copy an `<li class="branch">` in the `#projects` section. Set its `--line` colour and its GitHub link.
 - **Skills:** edit the `<ul class="line-stops">` lists in the `#skills` section.
 - **Hero map:** stations and line shapes are in the `LINES` and `STATIONS` arrays at the top of `site/assets/js/network.js`. Each station needs a matching `<a class="map-label" data-station="...">` in `index.html`. The SVG inside `.hero-map` is the flat fallback for browsers without WebGL. Update it when you change the map.
@@ -44,7 +47,7 @@ Line colours:
 
 | Token | Use |
 |---|---|
-| `--l-main` | Career (the main line) |
+| `--l-main` | Career (the main line), and architecture and patterns |
 | `--l-net` | .NET and mobile |
 | `--l-ai` | AI and agents |
 | `--l-web` | Web and scripting |

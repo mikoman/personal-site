@@ -19,7 +19,7 @@ THESIS: The career is a transit network. Roles are stations on one main line, an
 
 OWN-WORLD: Cool paper white ground (#F4F4F1), ink (#121212), four line colours: .NET blue, AI red, web green, tools violet. Overpass (from US highway signage) in heavy weights for names, Overpass Mono only for repo identifiers and codes. Lines, station discs, and 45° angles. No cards, no boxes, no gradients.
 
-STORY: The visitor sees the network, reads the name and the role in one glance, follows the main line through three employers, then the branches to six repos on GitHub, then the skill lines, and arrives at the terminus with an email.
+STORY: The visitor sees the network, reads the name and the role in one glance, follows the main line through four employers, then the branches to six repos on GitHub, then the skill lines, and arrives at the terminus with an email.
 
 FIRST VIEWPORT: Full-bleed WebGL canvas. The network is extruded tubes in an orthographic isometric view, right of centre, tilting with the cursor, with small trains running the lines. Left: "Miko Manko" at 6rem in Overpass 900, one-line role, a line legend, and two actions: "See the work" (primary) and "Email me". HTML station labels float on the 3D stations. Hovering a label lifts its line off the plane and softens the others.
 

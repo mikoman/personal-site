@@ -20,7 +20,7 @@ const COLORS = {
 };
 
 const LINES = [
-  { id: "main", points: [[-13, 0], [13, 0]], trains: 2, ends: [true, true], delay: 0 },
+  { id: "main", points: [[-16, 0], [13, 0]], trains: 2, ends: [true, true], delay: 0 },
   { id: "tools", points: [[-6, 0], [-6, -2], [-9, -5], [-13, -5]], trains: 1, ends: [false, true], delay: 0.55 },
   { id: "net", points: [[-3, 5], [0, 2], [0, -3], [2, -5], [4, -5]], trains: 1, ends: [true, false], delay: 0.7 },
   { id: "ai", points: [[6, 0], [6, -2], [9, -5], [13, -5]], trains: 1, ends: [false, true], delay: 0.85 },
@@ -28,6 +28,7 @@ const LINES = [
 ];
 
 const STATIONS = [
+  { id: "codetank", line: "main", at: [-12.5, 0] },
   { id: "rockstar", line: "main", at: [-6, 0], interchange: true },
   { id: "cvwallet", line: "main", at: [0, 0], interchange: true },
   { id: "fanbase", line: "main", at: [6, 0], interchange: true },
@@ -507,18 +508,24 @@ function start() {
         if (el.classList.contains("is-career")) {
           // Career labels run along the main line on its south side and end at their station.
           // No branch leaves a career station toward the south-west, so this side stays clear.
+          // A label with "is-north" runs on the north side and starts at its station, because
+          // the label of the next station east fills the south side.
           toScreen(sx + 1, y3, sz, screenB);
           const dx = screenB.x - screenA.x;
           const dy = screenB.y - screenA.y;
           const len = Math.hypot(dx, dy) || 1;
           const ux = dx / len;
           const uy = dy / len;
-          const ax = screenA.x - ux * 14 - uy * 11;
-          const ay = screenA.y - uy * 14 + ux * 11;
           const angle = Math.atan2(uy, ux);
+          const north = el.classList.contains("is-north");
+          const along = north ? 14 : -14;
+          const side = north ? -11 : 11;
+          const ax = screenA.x + ux * along - uy * side;
+          const ay = screenA.y + uy * along + ux * side;
 
           el.style.transform =
-            `translate3d(${ax.toFixed(1)}px, ${ay.toFixed(1)}px, 0) rotate(${angle.toFixed(4)}rad) translateX(-100%)`;
+            `translate3d(${ax.toFixed(1)}px, ${ay.toFixed(1)}px, 0) rotate(${angle.toFixed(4)}rad) ` +
+            (north ? "translateY(-100%)" : "translateX(-100%)");
         } else {
           if (!el.dataset.anchor) {
             el.dataset.anchor = labelAnchor(el);
