@@ -28,7 +28,7 @@ const LINES = [
 ];
 
 const STATIONS = [
-  { id: "codetank", line: "main", at: [-12.5, 0] },
+  { id: "codetank", line: "main", at: [-12.5, 0], interchange: true },
   { id: "rockstar", line: "main", at: [-6, 0], interchange: true },
   { id: "cvwallet", line: "main", at: [0, 0], interchange: true },
   { id: "fanbase", line: "main", at: [6, 0], interchange: true },
@@ -371,6 +371,11 @@ function start() {
 
     state.halfW = halfW;
     state.halfH = halfH;
+
+    // When the map draws small, show only the job labels, in a smaller size.
+    if (labelLayer) {
+      labelLayer.classList.toggle("is-compact", w / (2 * halfW) < 20);
+    }
     state.centerX = (fitBox.min.x + fitBox.max.x) / 2 - targetX * halfW;
     state.centerY = (fitBox.min.y + fitBox.max.y) / 2 - targetY * halfH;
   }
@@ -508,8 +513,9 @@ function start() {
         if (el.classList.contains("is-career")) {
           // Career labels run along the main line on its south side and end at their station.
           // No branch leaves a career station toward the south-west, so this side stays clear.
-          // A label with "is-north" runs on the north side and starts at its station, because
-          // the label of the next station east fills the south side.
+          // A label with "is-north" sits centred on its station, on the north side, because
+          // the label of the next station east fills the south side. Centred, it stays clear
+          // of the branches that leave that next station.
           toScreen(sx + 1, y3, sz, screenB);
           const dx = screenB.x - screenA.x;
           const dy = screenB.y - screenA.y;
@@ -518,14 +524,15 @@ function start() {
           const uy = dy / len;
           const angle = Math.atan2(uy, ux);
           const north = el.classList.contains("is-north");
-          const along = north ? 14 : -14;
-          const side = north ? -11 : 11;
+          const along = north ? 0 : -14;
+          const compact = labelLayer.classList.contains("is-compact");
+          const side = north ? (compact ? -9 : -16) : 11;
           const ax = screenA.x + ux * along - uy * side;
           const ay = screenA.y + uy * along + ux * side;
 
           el.style.transform =
             `translate3d(${ax.toFixed(1)}px, ${ay.toFixed(1)}px, 0) rotate(${angle.toFixed(4)}rad) ` +
-            (north ? "translateY(-100%)" : "translateX(-100%)");
+            (north ? "translate(-50%, -100%)" : "translateX(-100%)");
         } else {
           if (!el.dataset.anchor) {
             el.dataset.anchor = labelAnchor(el);

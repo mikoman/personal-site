@@ -11,7 +11,9 @@
     X-Frame-Options = "DENY"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
+# Asset file names carry no content hash, so browsers must check for a new
+# version on each visit. Netlify answers with 304 when the file is unchanged.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=0, must-revalidate"

@@ -327,6 +327,15 @@ a {
   color: var(--l-net);
 }
 
+/* The map draws small: job labels only, at the phone size. */
+.map-labels.is-compact .map-label:not(.is-career) {
+  display: none;
+}
+
+.map-labels.is-compact .map-label.is-career {
+  font-size: 0.75rem;
+}
+
 .hero-copy {
   position: absolute;
   left: clamp(16px, 4vw, 64px);
@@ -1089,8 +1098,7 @@ a {
     margin-top: 20px;
   }
 
-  .map-label:not(.is-career),
-  .map-label.is-minor {
+  .map-label:not(.is-career) {
     display: none;
   }
 
